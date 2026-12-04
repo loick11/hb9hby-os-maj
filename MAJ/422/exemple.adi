@@ -1,0 +1,8 @@
+Exemple de fichier ADIF pour essayer "Importer un fichier ADIF" du programme journal.
+Les indicatifs et les contacts sont inventes.
+<ADIF_VER:5>3.1.4 <PROGRAMID:7>exemple <EOH>
+<CALL:6>F4XYZA <QSO_DATE:8>20261101 <TIME_ON:6>081500 <BAND:3>40m <FREQ:5>7.074 <MODE:3>FT8 <RST_SENT:3>-08 <RST_RCVD:3>-15 <GRIDSQUARE:4>JN18 <EOR>
+<call:6>DL1XYZ <qso_date:8>20261101 <time_on:4>0932 <freq:6>14.205 <mode:3>SSB <rst_sent:2>59 <rst_rcvd:2>57 <name:4>Hans <qth:7>Hamburg <gridsquare:6>JO43xn <comment:22>Antenne verticale <5/8 <eor>
+<CALL:5>G0ABC <QSO_DATE:8:D>20261102 <TIME_ON:6>190230 <BAND:3>80M <MODE:2>CW <RST_SENT:3>599 <RST_RCVD:3>579 <NAME:4>John <TX_PWR:2>50 <EOR>
+<CALL:6>EA3XYZ <QSO_DATE:8>20261103 <TIME_ON:6>120000 <BAND:3>20m <FREQ:5>14.08 <MODE:4>MFSK <SUBMODE:3>FT4 <RST_SENT:3>+02 <RST_RCVD:3>-03 <GRIDSQUARE:4>JN11 <EOR>
+<CALL:8>IK2XYZ/P <QSO_DATE:8>20261104 <TIME_ON:6>154501 <FREQ:7>145.500 <MODE:2>FM <RST_SENT:2>59 <RST_RCVD:2>59 <QTH:10>Monte Rosa <COMMENT:15>Sommet SOTA I/x <EOR>

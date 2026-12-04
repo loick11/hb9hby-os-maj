@@ -1,0 +1,332 @@
+# HB9HBY OS - catalogue des imprimantes : quel langage chaque famille comprend, et ce que le systeme en fait.
+# Ecrit le 23.11.2026. Voir informations/impression.md pour les explications. Pour chercher : imprimantes cherche MOT
+#
+# Une ligne par fabricant et par serie :
+#   fabricant ; serie ou modeles ; genre ; langages compris ; liaison ; depuis (annee, a peu pres) ; avec HB9HBY OS ; source
+# Avec HB9HBY OS :
+#   oui : ipp      imprimantes ajoute NOM ipp://ADRESSE/ipp/print      (impression sans pilote, port 631)
+#   oui : pcl      imprimantes ajoute NOM pcl://ADRESSE                (PCL 5 en noir et blanc, port 9100) ou par USB
+#   oui : tickets  imprimantes ajoute NOM tickets://ADRESSE            (ESC/POS, port 9100) ou par USB
+#   oui : usb ptouch   imprimantes ajoute NOM usb ptouch 12mm         (etiquettes Brother P-touch ; ptouch://ADRESSE par le reseau)
+#   non            langage ferme ou pas encore fait ; « a verifier » : cela depend du modele ou d'un reglage
+# Sources :
+#   F  documentation publique du fabricant (fiches techniques, manuels de reference des commandes)
+#   P  liste publique des imprimantes certifiees IPP Everywhere du Printer Working Group, https://www.pwg.org/printers/
+#      (2016 modeles, de septembre 2016 a novembre 2026, releves le 23.11.2026 ; resumes ici par famille)
+#   A  Apple, « About AirPrint » : la liste n'est plus telechargeable (recherche modele par modele), reprise ici par serie
+#   O  base OpenPrinting (https://openprinting.github.io/printers/) pour les langages fermes des modeles d'entree de gamme
+# AUCUNE de ces imprimantes n'a ete essayee pour de bon : le systeme n'a imprime que sur de fausses imprimantes.
+# 297 lignes : 94 familles ecrites a la main, 203 familles certifiees IPP Everywhere ; 38 fabricants ou marques.
+#
+# ---- HP ----
+HP ; LaserJet II, III, 4, 5, 6 ; laser noir ; PCL 4 puis PCL 5 ; parallele, puis reseau 9100 ; 1987 ; oui : pcl (modeles a prise USB ou carte reseau seulement) ; F
+HP ; LaserJet 1100, 1200, 1300, 1320, 2100, 2200, 2300, 2400 ; laser noir ; PCL 5e, PCL 6 ; USB, reseau 9100 ; 1998 ; oui : pcl ; F
+HP ; LaserJet 4000 a 4350, 5000 a 5200, 8000 a 9050 ; laser noir ; PCL 5e, PCL 6, PostScript ; USB, reseau 9100 ; 1997 ; oui : pcl ; F
+HP ; LaserJet P2015, P2035, P2055, P3005, P3015, P4014, P4015, P4515 ; laser noir ; PCL 5e, PCL 6 (PostScript sur certains) ; USB, reseau 9100 ; 2006 ; oui : pcl ; F
+HP ; LaserJet Pro 400 M401, M402, M403, M404, M405 ; laser noir ; PCL 5, PCL 6, PostScript ; USB, reseau 9100, IPP ; 2012 ; oui : pcl ou ipp ; F P
+HP ; LaserJet Enterprise M5xx, M6xx, M8xx ; laser noir ; PCL 5, PCL 6, PostScript ; USB, reseau 9100, IPP ; 2011 ; oui : pcl ou ipp ; F
+HP ; LaserJet Pro M203, M227, M118, M148 ; laser noir ; PCL 5, PCL 6, PostScript, URF, PWG Raster ; USB, reseau, IPP ; 2016 ; oui : pcl ou ipp ; F
+HP ; Color LaserJet 2500 a 5550, CP2025, CP3525, CP4025, M451, M452, M551 a M555 ; laser couleur ; PCL 5c, PCL 6, PostScript ; USB, reseau 9100, IPP ; 2002 ; oui : pcl en noir et blanc ; ipp en couleur sur les modeles recents ; F
+HP ; LaserJet 1000, 1005, 1018, 1020, P1005, P1006, P1007, P1008, P1102, P1505, M1005, M1120, M1132, M1212 ; laser noir d'entree de gamme ; ZjStream, XQX (langages fermes, « host-based ») ; USB ; 2001 ; non (langage ferme) ; F O
+HP ; LaserJet Pro M12, M15, M26, M28, M102, M104, M130, Laser 107, 135, 137, Neverstop 1000, 1200 ; laser noir d'entree de gamme ; PCLmS, PCLm ou SPL (fermes) ; par le reseau : URF sur les modeles Wi-Fi ; USB, Wi-Fi ; 2016 ; USB non ; Wi-Fi : ipp a verifier ; F
+HP ; LaserJet P1102w, P1606dn, P1566 ; laser noir ; host-based ; P1606dn aussi PCL 5e ; URF apres mise a jour ; USB, reseau ; 2010 ; P1606dn oui : pcl ; les autres : ipp a verifier ; F
+HP ; DeskJet, Photosmart, ENVY, OfficeJet (jet d'encre, avant 2010) ; jet d'encre ; PCL 3 GUI (ce n'est PAS le PCL 5 des lasers) ; USB ; 1994 ; non ; F O
+HP ; DeskJet, ENVY, OfficeJet, OfficeJet Pro, Smart Tank, Tango (Wi-Fi ou reseau) ; jet d'encre ; par USB : PCL 3 GUI ; par le reseau : URF (AirPrint), puis PWG Raster ; USB, IPP ; 2010 ; reseau oui : ipp ; USB non ; F A P
+HP ; OfficeJet Pro X, PageWide ; jet d'encre a barre fixe ; PCL 5, PCL 6, PostScript, PWG Raster ; USB, reseau 9100, IPP ; 2013 ; oui : pcl ou ipp ; F P
+HP ; DesignJet (traceurs) ; grand format ; HP-GL/2, HP RTL, PCL 3 GUI ; modeles recents : PWG Raster ; USB, reseau ; 1991 ; non, sauf modeles certifies ci-dessous ; F P
+# ---- Epson ----
+Epson ; Expression Home et Premium XP-200 a XP-900 (dont XP-830), Expression Photo XP-9xx, XP-15000 ; jet d'encre ; par USB : ESC/P-R ; par le reseau : URF (AirPrint), PWG Raster sur la plupart ; USB, Wi-Fi, IPP ; 2012 ; reseau : ipp (URF sur, PWG Raster a verifier sur chaque modele) ; USB non ; F A
+Epson ; WorkForce WF-2xxx, WF-3xxx, WF-4xxx, WF-7xxx ; jet d'encre ; ESC/P-R ; reseau : URF, PWG Raster ; USB, reseau, IPP ; 2011 ; reseau oui : ipp ; USB non ; F A
+Epson ; WorkForce Pro WF-5xxx, WF-6xxx, WF-8xxx, WF-C5xxx, WF-C8xxx, Enterprise WF-C17590, WF-C20xxx ; jet d'encre de bureau ; ESC/P-R ; PCL 5, PCL 6 et PostScript sur les modeles « PCL/PS » ; reseau : URF, PWG Raster ; USB, reseau ; 2013 ; oui : ipp ; pcl sur les modeles PCL ; F A
+Epson ; EcoTank ET-2xxx a ET-16xxx, L3xxx a L15xxx ; jet d'encre a reservoirs ; ESC/P-R ; reseau : URF, PWG Raster ; USB, Wi-Fi ; 2015 ; reseau oui : ipp ; USB non ; F A P
+Epson ; Stylus C, D, DX, SX, BX, Photo R, PX (avant 2012) ; jet d'encre ; ESC/P 2 en trame, puis ESC/P-R ; USB ; 1994 ; non ; F O
+Epson ; SureColor SC-P, SC-T, Stylus Pro ; photo et grand format ; ESC/P en trame, ESC/P-R ; USB, reseau ; 2000 ; non ; F
+Epson ; AcuLaser C, M, MX, WorkForce AL-M, AL-C ; laser ; ESC/Page ; PCL 5e, PCL 6 et PostScript sur les modeles N, DN ; USB, reseau 9100 ; 1999 ; oui : pcl sur les modeles qui ont PCL ; sinon non ; F
+Epson ; LQ, FX, LX, DFX, PLQ ; matricielle a aiguilles ; ESC/P, ESC/P 2 (texte et trame) ; parallele, USB ; 1980 ; non (ESC/P pas fait) ; F
+Epson ; TM-T20, TM-T20II, TM-T20III, TM-T20X ; tickets thermiques 80 ou 58 mm ; ESC/POS ; USB ; reseau 9100 ou serie selon la version ; 2010 ; oui : tickets (USB ou reseau) ; F
+Epson ; TM-T88III, IV, V, VI, VII ; tickets thermiques 80 mm ; ESC/POS ; USB, reseau 9100, serie ; 1998 ; oui : tickets ; F
+Epson ; TM-m10, TM-m30, TM-m30II, TM-m30III, TM-m50 ; tickets thermiques ; ESC/POS ; USB, reseau 9100, Bluetooth ; 2016 ; oui : tickets (USB ou reseau) ; F
+Epson ; TM-T70, TM-T82, TM-T81, TM-T83, TM-L90, TM-P20, TM-P60, TM-P80 ; tickets et etiquettes thermiques ; ESC/POS ; USB, reseau, Bluetooth ; 2005 ; oui : tickets (pas par Bluetooth) ; F
+Epson ; TM-U220, TM-U295, TM-H6000 ; tickets a aiguilles, cheques ; ESC/POS en mode texte et image par colonnes ; USB, serie, reseau ; 1998 ; non (pas de trame « GS v 0 » sur les modeles a aiguilles) ; F
+Epson ; ColorWorks C3500, C4000, C6000, C7500 ; etiquettes couleur ; ESC/Label (proche de ZPL), ESC/P-R ; USB, reseau ; 2012 ; non ; F
+Epson ; LabelWorks LW ; etiquettes ; propre a Epson ; USB, Bluetooth ; 2010 ; non ; F
+# ---- Canon ----
+Canon ; PIXMA iP, iX, MG, MX, MP, TS, TR, G (USB) ; jet d'encre ; BJRaster / IJ raster (ferme) ; USB ; 2001 ; non ; F O
+Canon ; PIXMA MG, MX, TS, TR, G, GX, MAXIFY (Wi-Fi ou reseau) ; jet d'encre ; URF (AirPrint), PWG Raster (Mopria, IPP Everywhere depuis 2022) ; Wi-Fi, IPP ; 2011 ; reseau oui : ipp ; USB non ; F A P
+Canon ; i-SENSYS / imageCLASS LBP2900, LBP3010, LBP6000, LBP6020, LBP6030, MF3010, MF4410 ; laser noir d'entree de gamme ; CAPT, UFR II LT (fermes) ; USB ; 2004 ; non ; F O
+Canon ; i-SENSYS / imageCLASS LBP6xxx dn, LBP2xx, LBP6xx, MF4xx, MF5xx, MF6xx, MF7xx ; laser ; UFR II ; PCL 5e, PCL 6 (PostScript sur certains) ; URF sur les modeles Wi-Fi ; USB, reseau 9100, IPP ; 2010 ; oui : pcl si le modele a PCL, sinon ipp ; F A
+Canon ; imageRUNNER, imageRUNNER ADVANCE, imagePRESS ; copieur multifonction ; UFR II, PCL 5, PCL 6, PostScript 3 ; reseau 9100, IPP ; 2000 ; oui : pcl (kit PCL monte) ; F P
+Canon ; SELPHY CP, ES ; photo a sublimation ; propre a Canon ; URF sur CP1200 et suivants ; USB, Wi-Fi ; 2004 ; non par USB ; ipp a verifier par Wi-Fi ; F
+Canon ; imagePROGRAF iPF, PRO, TM, TX ; grand format ; GARO (ferme), HP-GL/2 ; modeles recents : PWG Raster ; USB, reseau ; 2006 ; non, sauf modeles certifies ci-dessous ; F P
+# ---- Brother ----
+Brother ; HL-L2300D, HL-L2310D, HL-1110, HL-1210W, DCP-1510, DCP-1610W, HL-2130, HL-2240 ; laser noir d'entree de gamme ; « GDI » (trame Brother, fermee) ; URF sur les modeles Wi-Fi recents ; USB, Wi-Fi ; 2010 ; USB non ; Wi-Fi : ipp a verifier ; F O
+Brother ; HL-L2350DW, L2370DN, L2375DW, L2390, MFC-L2710, L2750, DCP-L2530, L2550 ; laser noir ; PCL 6 (dont PCL 5e) sur les modeles DN et DW, sinon GDI ; URF ; USB, reseau 9100, IPP ; 2017 ; oui : ipp ; pcl a verifier ; F A
+Brother ; HL-5xxx, HL-6xxx, HL-L5xxx, HL-L6xxx, MFC-8xxx, MFC-L5xxx, MFC-L6xxx ; laser noir de bureau ; PCL 6 (dont PCL 5e), BR-Script 3 (PostScript), IBM Proprinter, Epson FX ; USB, reseau 9100, IPP ; 2003 ; oui : pcl ; F
+Brother ; HL-L3xxx, HL-L8xxx, HL-L9xxx, MFC-L3xxx, MFC-L8xxx, MFC-L9xxx, DCP-L3xxx ; laser et LED couleur ; PCL 6, BR-Script 3 ; L3xxx d'entree de gamme : GDI ; URF ; USB, reseau, IPP ; 2014 ; oui : ipp ; pcl en noir et blanc si le modele a PCL ; F A P
+Brother ; MFC-J, DCP-J, HL-J, DCP-T, MFC-T ; jet d'encre ; trame Brother (fermee) par USB ; URF, PWG Raster par le reseau ; USB, Wi-Fi, IPP ; 2012 ; reseau oui : ipp ; USB non ; F A P
+Brother ; P-touch PT-P700, PT-H500, PT-E500, PT-E550W, PT-P750W, PT-P710BT ; etiquettes sur ruban TZe de 3,5 a 24 mm (tete de 180 points par pouce) ; mode trame P-touch (Brother, « Raster Command Reference ») ; USB, Wi-Fi sur PT-E550W et PT-P750W ; 2013 ; oui : usb ptouch (reconnue au branchement, dire le ruban : 12mm, 24mm...), ou ptouch://ADRESSE par le reseau ; pas par Bluetooth ; jamais essaye sur une vraie ; F
+Brother ; P-touch PT-P900, PT-P900W, PT-P950NW, PT-P910BT ; etiquettes sur ruban de 3,5 a 36 mm (tete de 360 points par pouce) ; mode trame P-touch (Brother, « Raster Command Reference ») ; USB, Wi-Fi, reseau 9100 ; 2016 ; oui : usb ptouch (reconnue au branchement), ou ptouch://ADRESSE 360 par le reseau ; jamais essaye sur une vraie ; F
+Brother ; P-touch PT-D600, PT-D800W, PT-2430PC, PT-2730, PT-9700PC, PT-9800PCN, PT-1230PC ; etiquettes sur ruban ; mode trame P-touch, mais Brother n'en publie pas la reference pour ces modeles ; USB ; 2008 ; non (pour essayer quand meme comme une PT-P700 : imprimantes ajoute NOM usb ptouch 12mm) ; F
+Brother ; QL-500, QL-550, QL-560, QL-570, QL-580N, QL-650TD, QL-700, QL-800, QL-810W, QL-820NWB, QL-1050, QL-1060N, QL-1100, QL-1110NWB, QL-1115NWB ; etiquettes papier, rouleaux DK continus ou predecoupes ; mode trame QL (Brother, « Raster Command Reference » : lignes de 720 ou 1296 aiguilles envoyees de droite a gauche) ; USB, Wi-Fi, reseau 9100 ; 2004 ; oui : usb ql (reconnue au branchement, dire le rouleau : 62mm, 29x90...), ou ql://ADRESSE avec le modele par le reseau (trouvee toute seule par « imprimantes reseau ») ; jamais essaye sur une vraie ; F
+Brother ; QL-600, QL-710W, QL-720NW ; etiquettes papier ; mode trame QL, mais la reference de ces modeles n'a pas ete lue ; USB, Wi-Fi, reseau ; 2012 ; non (pour essayer quand meme comme un modele voisin : imprimantes ajoute NOM usb ql QL-700 62mm) ; F
+Brother ; TD-2020, TD-2120N, TD-4410D, TD-4520DN, RJ-2xxx, RJ-3xxx, RJ-4xxx ; etiquettes et recus ; trame Brother ; emulations ZPL, ESC/POS selon le modele ; USB, reseau, Bluetooth ; 2012 ; a verifier : tickets si l'emulation ESC/POS est choisie ; F
+# ---- Samsung (repris par HP en 2017) ----
+Samsung ; ML-1xxx, ML-2xxx, SCX-3xxx, SCX-4xxx, CLP-3xx, CLX-3xxx, Xpress M2020, M2070, C410, C430, C460, C480 ; laser d'entree de gamme ; SPL, QPDL (fermes) ; URF sur quelques modeles Wi-Fi ; USB, Wi-Fi ; 2002 ; non ; F O
+Samsung ; ML-3xxx ND, ML-4xxx, ML-5xxx, SCX-5xxx, SCX-6xxx, CLP-6xx, CLP-7xx, ProXpress M3xxx, M4xxx, C2xxx, C3xxx, MultiXpress ; laser de bureau ; PCL 5e, PCL 6, PostScript 3, SPL ; USB, reseau 9100 ; 2004 ; oui : pcl ; F
+# ---- Lexmark ----
+Lexmark ; Optra, E120n a E460, T420 a T654, C5xx, C7xx, X2xx a X6xx ; laser ; PCL 5e, PCL 6, PostScript, PPDS ; USB, reseau 9100 ; 1995 ; oui : pcl ; F
+Lexmark ; MS, MX, CS, CX, B, MB, C, MC (depuis 2012) ; laser ; PCL 5e, PCL 6, PostScript 3 ; URF, PWG Raster sur les series recentes ; USB, reseau 9100, IPP ; 2012 ; oui : pcl ou ipp ; F P
+Lexmark ; Z, X, P, S, Pro (jet d'encre, 1998 a 2012) ; jet d'encre ; propre a Lexmark (ferme) ; USB ; 1998 ; non ; F O
+# ---- Kyocera ----
+Kyocera ; FS-1xxx a FS-9xxx, ECOSYS P, M, PA, MA, TASKalfa ; laser ; PRESCRIBE, PCL 5e/5c, PCL 6, KPDL (PostScript) ; URF, PWG Raster sur les series recentes ; USB, reseau 9100, IPP ; 1995 ; oui : pcl ou ipp ; F
+Kyocera ; FS-1020MFP, FS-1025MFP, FS-1040, FS-1041, FS-1060DN, FS-1061DN, FS-1120MFP, FS-1220MFP ; laser d'entree de gamme ; GDI (ferme) ; USB ; 2012 ; non ; F O
+# ---- Xerox ----
+Xerox ; Phaser 3xxx a 7xxx, WorkCentre 3xxx a 7xxx, VersaLink B, C, AltaLink, ColorQube, PrimeLink ; laser, encre solide ; PCL 5e/5c, PCL 6, PostScript 3 ; URF, PWG Raster sur les series recentes ; USB, reseau 9100, IPP ; 1998 ; oui : pcl ou ipp ; F
+Xerox ; Phaser 3010, 3020, 3040, 3052, 3117, 3124, WorkCentre 3025, 3045, 3119 ; laser d'entree de gamme ; GDI, SPL (fermes) ; URF sur les modeles Wi-Fi ; USB, Wi-Fi ; 2005 ; non par USB ; ipp a verifier par Wi-Fi ; F O
+Xerox ; B210, B205, B215, B225, B230, B235, C230, C235, B305, B310, C310, C315 ; laser ; PCL 5e, PCL 6, PostScript ; URF, PWG Raster ; USB, reseau, IPP ; 2019 ; oui : pcl ou ipp ; F
+# ---- Ricoh, Lanier, Savin, Gestetner, NRG ----
+Ricoh ; Aficio, SP 3xxx a SP 8xxx, SP C2xx a C8xx, MP, MP C, IM, IM C, P, P C ; laser, copieur ; PCL 5e/5c, PCL 6, RPCS (ferme) ; PostScript en option ; reseau 9100, IPP ; 1999 ; oui : pcl ; F P
+Ricoh ; SP 100, SP 111, SP 112, SP 150, SP 200, SP 201, SP 204, SP 211, SP 213, SP 220, SP C240, SP C250, SP C260 ; laser d'entree de gamme ; GDI, DDST (fermes) ; USB, Wi-Fi ; 2010 ; non ; F O
+# ---- OKI ----
+OKI ; B4xx, B5xx, B7xx, B8xx, C3xx, C5xx, C6xx, C7xx, C8xx, C9xx, MB, MC, ES ; LED ; PCL 5e/5c, PCL 6, PostScript 3 (selon le modele) ; USB, reseau 9100, IPP ; 2003 ; oui : pcl ou ipp ; F P
+OKI ; B2200, B2400, B4100, B4200, B4250, C110, C130n, C3100, C3200, C3300, C3400, C3450, C3600, C5600, C5650 ; LED d'entree de gamme ; GDI, Hiper-C (fermes) ; USB ; 2003 ; non ; F O
+OKI ; Microline ML ; matricielle a aiguilles ; IBM Proprinter, Epson ESC/P ; parallele, USB ; 1985 ; non (ESC/P pas fait) ; F
+# ---- Konica Minolta, Sharp, Toshiba, Pantum, Dell, autres ----
+Konica Minolta ; bizhub, bizhub C, bizhub PRO, pagepro 4xxx, 5xxx, magicolor 4xxx a 8xxx ; laser, copieur ; PCL 5e/5c, PCL 6, PostScript 3 ; reseau 9100, IPP ; 2004 ; oui : pcl ; F
+Konica Minolta ; pagepro 1300W, 1350W, 1400W, 1500W, magicolor 1600W, 1650, 1680MF, 1690MF, 2300W, 2400W, 2500W ; laser d'entree de gamme ; GDI (ferme) ; USB ; 2003 ; non ; F O
+Sharp ; MX, AR, BP ; copieur ; SPLC, PCL 6, PCL 5 ; PostScript en option ; reseau 9100, IPP ; 2003 ; oui : pcl si le kit PCL est monte ; F
+Toshiba ; e-STUDIO ; copieur ; PCL 5e/5c, PCL 6, PostScript 3 ; reseau 9100, IPP ; 2003 ; oui : pcl ; F
+Pantum ; P2200, P2500, P2500W, M6500, M6550, M6600 ; laser noir d'entree de gamme ; GDI (ferme) ; URF sur quelques modeles Wi-Fi ; USB, Wi-Fi ; 2011 ; non par USB ; F O
+Pantum ; P3010, P3300, M6700, M6800, M7100, M7200, BP5100, BM5100, CP1100, CM1100, CP2200 ; laser ; PCL 5e, PCL 6, PostScript 3 ; URF, PWG Raster ; USB, reseau, IPP ; 2016 ; oui : pcl ou ipp ; F
+Dell ; 17xx, 23xx, 33xx, 53xx, B, C, E, H, S (lasers) ; laser ; PCL 5e, PCL 6, PostScript sur la plupart ; modeles 1100, 1110, 1130, 1133, B1160, E310 : GDI ; USB, reseau 9100 ; 2003 ; oui : pcl sauf les modeles GDI ; F
+Fujifilm (Fuji Xerox) ; DocuPrint, ApeosPort, Apeos, DocuCentre ; laser, copieur ; PCL 5, PCL 6, PostScript 3 ; DocuPrint P/M d'entree de gamme : HBPL (ferme) ; USB, reseau 9100, IPP ; 2000 ; oui : pcl sauf les modeles HBPL ; F
+Triumph-Adler, Utax, Olivetti, Develop, Sindoh, Muratec ; copieurs (machines Kyocera, Konica Minolta ou propres) ; laser ; PCL 5e/5c, PCL 6, PostScript ; reseau 9100, IPP ; 2000 ; oui : pcl ; F
+Panasonic ; KX-MB, KX-FLB, KX-P ; laser multifonction ; GDI (ferme) ; PCL 6 sur KX-MB2xxx et DP-MB ; USB, reseau ; 2003 ; non sauf modeles PCL ; F O
+Apple ; LaserWriter, Color LaserWriter ; laser ; PostScript ; LocalTalk, parallele, Ethernet ; 1985 ; non (PostScript pas fait) ; F
+# ---- imprimantes a tickets (caisse) ----
+Star Micronics ; TSP650II, TSP700II, TSP800II, mC-Print2, mC-Print3, mPOP, BSC10 ; tickets thermiques ; StarPRNT ou Star Line ; emulation ESC/POS a choisir sur l'imprimante ; USB, reseau 9100, Bluetooth ; 2008 ; oui : tickets, emulation ESC/POS choisie ; F
+Star Micronics ; TSP100, TSP143 (futurePRNT) ; tickets thermiques ; Star Graphic (trame Star, pas ESC/POS) ; USB, reseau ; 2005 ; non ; F
+Bixolon ; SRP-330, SRP-332, SRP-350, SRP-352, SRP-380, SRP-382, SRP-F310, SRP-Q300, SPP-R200, SPP-R310 ; tickets thermiques ; compatible ESC/POS ; USB, reseau 9100, Bluetooth ; 2005 ; oui : tickets ; F
+Citizen ; CT-S280, CT-S310II, CT-S601, CT-S651, CT-S801, CT-S851, CT-E301, CT-E351, CT-E601, CT-D150 ; tickets thermiques ; compatible ESC/POS ; USB, reseau 9100 ; 2006 ; oui : tickets ; F
+Custom ; Kube, Kube II, Q3, VKP80, TG2480, Plus ; tickets thermiques, bornes ; compatible ESC/POS ; USB, reseau 9100, serie ; 2005 ; oui : tickets ; F
+Seiko Instruments ; RP-D10, RP-E10, RP-E11, RP-F10, MP-B20, MP-B30 ; tickets thermiques ; compatible ESC/POS ; USB, reseau, Bluetooth ; 2010 ; oui : tickets ; F
+Sewoo ; LK-T21, LK-T32, LK-TL200, SLK-TS400, LK-P21, LK-P41 ; tickets thermiques ; compatible ESC/POS ; USB, reseau 9100 ; 2006 ; oui : tickets ; F
+Sam4s ; Ellix 30, Ellix 40, Ellix 50, Giant 100, Gcube ; tickets thermiques ; compatible ESC/POS ; USB, reseau 9100, serie ; 2008 ; oui : tickets ; F
+Posiflex, Partner Tech, NCR, Toshiba TEC ; PP-6900, PP-8800, RP-630, 7197, TRST-A00, TRST-A10 ; tickets thermiques ; compatible ESC/POS ; USB, reseau, serie ; 2005 ; oui : tickets (a verifier modele par modele) ; F
+SNBC, Metapace, Aures, Oxhoo ; BTP-R880NP, BTP-N80, T-1, T-3, T-25, ODP 333, ODP 444, TP330 ; tickets thermiques ; compatible ESC/POS ; USB, reseau 9100 ; 2008 ; oui : tickets ; F
+Xprinter, Rongta, HPRT, Munbyn, GOOJPRT, Zjiang, Netum, HOIN, Gprinter ; XP-58, XP-80, XP-Q200, XP-N160, RP80, RP326, TP80x, ITPP047, PT-210, ZJ-5890, ZJ-8220, GP-L80160 ; tickets thermiques (copies) ; compatible ESC/POS ; USB, reseau 9100, Bluetooth ; 2010 ; oui : tickets ; F
+DCC ; ReceiptNOW ; serveur de tickets ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau ; 2022 ; oui : ipp ; P
+# ---- imprimantes a etiquettes ----
+Zebra ; LP 2824, LP 2844, TLP 2844, GK420, GX420, GX430, ZD220, ZD230, ZD420, ZD421, ZD620, ZD621, ZT2xx, ZT4xx, ZT6xx, ZQ ; etiquettes thermiques ; ZPL II (EPL sur les anciennes) ; USB, reseau 9100, serie ; 1995 ; non : ZPL pas encore fait ; F
+Dymo ; LabelWriter 400, 450, 450 Turbo, 450 Twin Turbo, 4XL, 550, 5XL, LabelManager PnP, 420P ; etiquettes thermiques ; trame Dymo (documentee : « LabelWriter Technical Reference ») ; USB, reseau ; 2005 ; non : pas encore fait ; F
+TSC, Godex, Argox, Xprinter (etiquettes) ; TTP-244, TE200, TE300, DA210, G500, EZ-1100, OS-214, XP-420B, XP-460B ; etiquettes thermiques ; TSPL, EZPL, PPLA/PPLB ; souvent une emulation ZPL ou EPL ; USB, reseau 9100 ; 2005 ; non : pas encore fait ; F
+SATO, Honeywell (Intermec, Datamax), Citizen (CL), Bixolon (SLP), Toshiba TEC (B-), cab ; CL4NX, WS4, PC42, PM43, E-4204, CL-S521, CL-S621, SLP-DX220, B-EV4, B-FV4, MACH, SQUIX ; etiquettes ; SBPL, IPL, Fingerprint, DPL, SLCS, TPCL, JScript ; souvent une emulation ZPL ; USB, reseau 9100 ; 1995 ; non : pas encore fait ; F
+Rollo, Munbyn, Phomemo, Jadens, Nelko, iDPRT (etiquettes d'expedition) ; X1038, ITPP941, PM-246, SP410 ; etiquettes thermiques 4 x 6 pouces ; trame propre, proche de TSPL ; USB, Bluetooth ; 2017 ; non ; F
+# ---- photo, cartes, autres ----
+DNP, Mitsubishi, HiTi, Kodak, Citizen (CX, CY), Sinfonia ; DS40, DS620, DS-RX1, CP-D70, CP-K60, P525L, 305, 6800, 7000 ; photo a sublimation ; propres a chaque fabricant (fermes) ; USB ; 2000 ; non ; O
+Evolis, Zebra (ZXP, ZC), Fargo, Magicard, Datacard ; Primacy, Zenius, ZC100, ZC300, DTC1250e, 300, SD260 ; cartes plastifiees ; propres a chaque fabricant ; USB, reseau ; 2000 ; non ; F
+Toute imprimante partagee par un autre ordinateur ou un serveur d'impression qui parle IPP ; partage CUPS, boitier AirPrint ; toute ; PWG Raster ou URF par IPP ; reseau ; 2012 ; oui : ipp (pas essaye) ; F
+# ---- familles certifiees IPP Everywhere (liste du PWG, par fabricant) ----
+Brother ; DCP-20W series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Brother ; DCP-T430W series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Brother ; DCP-T730DW series (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Brother ; MFC-J4550DW series (25 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Brother ; MFC-J5117DW series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Brother ; MFC-J6977DW series (13 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Brother ; MFC-J742DN series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Brother ; MFC-L8970CDW series (10 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Brother ; MFC-T930DW series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Brother ; MFC-T980DW series (6 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; C1538 II (6 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; G3030 series (10 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; G3070 series (16 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; G3080 series (7 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; G3090 series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; G4070 series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; G4080 series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; G4090 series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; GX1000 series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; GX2000 series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; GX3000 series (11 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; GX4000 series (12 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; GX5100 series (10 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; GX5500 series (10 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; GX6100 series (10 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; GX6500 series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; GX7100 series (13 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; i-SENSYS LBP647Cdw Series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; i-SENSYS MF275dw II Series (9 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; i-SENSYS MF667Cdw Series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; i-SENSYS X C1936P/imageFORCE C1935P/Satera LBP812Ci/LBP811C/imageCLASS LBP811Cx (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; imageCLASS LBP468x/Satera LBP463i/LBP462/LBP461 (4 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; imageFORCE 1440F Series (10 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE 1440P Series (8 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE 1643F Series (5 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE 1643P Series (7 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE 6170/6160/6155 (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; imageFORCE 710F/710FZ/610F/610FZ/520F/520FZ (6 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE 8105/8195/8186 (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE C1333F Series (11 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE C1333P Series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE C3150 (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE C5170/C5160/C5150/C5140 (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; imageFORCE C611F/C611FZ/C521F/C521FZ/C431F/C431FZ/C331F/C331FZ (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageFORCE C7165 (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; imagePRESS C270/C265 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; imageRUNNER 2224 II Series (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageRUNNER 2425 II Series (2 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageRUNNER 2945 (5 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX 4945/4935/4925series (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX 6800 Series (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX 6980 (1 modele) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX 719/619/529series (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX 8905/8995/8986series (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX C359/C259series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX C3935/C3930/C3926/C3922series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX C568 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; imageRUNNER ADVANCE DX C5800 Series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; imageRUNNER C3326 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Canon ; LBP1871/ X LBP1861 (8 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; LBP732Cx (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; LBP863Ci (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; PRO-1100 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; PRO-200S series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; PRO-310 series (2 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; Satera 971Ci (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; Satera LBP961C (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; TC-20 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; TC-20M Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; TC-21 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; TC-21M (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-500 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-510 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-510M Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-515 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-600 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-610 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-610M Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TM-615 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TR160 series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; TR7800 series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; TS3600 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; TS3600 series (7 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; TS3700 series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; TS7630 series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; TS7700 series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; TS8630 (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; TS8700 series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; TS8800 series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; TS8930 series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Canon ; TX-1300 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; TX-3300 Series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Canon ; XK110 (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; XK120 series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Canon ; XK130 series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Canon ; XK140 series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Epson ; AM-C10000 Series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Epson ; EM-C8101 Series (16 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Epson ; EP-887A Series (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Epson ; EP-988A3 Series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Epson ; ET-2910 Series (15 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Epson ; ET-4950 Series (29 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Epson ; L4350 Series (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Epson ; L5390 Series (6 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Epson ; PX-M7120FP Series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Epson ; PX-M8010FX Series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+Epson ; XP-8800 Series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Epson ; XP-980 Series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+HP ; AMP Printer series (16 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; Color LaserJet Pro M453-M454 series (7 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2019 ; oui : ipp ; P
+HP ; Color LaserJet Pro MFP 3301-3304 3388 series (22 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; Color LaserJet Pro MFP 4301 - 4303 Series (26 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; Color LaserJet Pro MFP M478-M479 series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2019 ; oui : ipp ; P
+HP ; DesignJet Smart Tank T918 MFP (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; DesignJet Studio Printer series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+HP ; DesignJet T830 Multifunction Printer (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2016 ; oui : ipp ; P
+HP ; DesignJet T950 MFP (7 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; DesignJet XL 3800 MFP (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; DeskJet 2600 All-in-One Printer series (42 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; DeskJet 2700 All-in-One Printer series (19 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+HP ; DeskJet 2700e All-in-One Printer series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+HP ; DeskJet 3700 All-in-One Printer series (42 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; DeskJet 4200 series (45 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; DeskJet 4300 series (48 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+HP ; DeskJet Ink Advantage Ultra 4800 series (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+HP ; DeskJet Plus 4100 All-in-One series (16 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+HP ; DeskJet Plus 4100e All-in-One series (10 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+HP ; Envy 6500e series (30 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+HP ; ENVY Inspire 7900 series (33 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+HP ; Envy Photo 7900 All-in-One Printer series (11 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+HP ; ENVY Pro 6400 All-in-One Printer series (76 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+HP ; LaserJet M213-M224 (6 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+HP ; LaserJet MFP M141cw (13 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+HP ; LaserJet MFP M235sdw (4 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+HP ; LaserJet MFP M236sdw (25 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+HP ; LaserJet MFP M238-M249 (10 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+HP ; LaserJet Pro M404-M405 series (12 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2019 ; oui : ipp ; P
+HP ; LaserJet Pro MFP 3101-3108 Series (13 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+HP ; LaserJet Pro MFP 4100 series (22 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+HP ; LaserJet Pro MFP 4101fdw (36 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+HP ; LaserJet Pro MFP M126 plus series (2 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+HP ; LaserJet Pro MFP M428-M429 series (12 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2019 ; oui : ipp ; P
+HP ; LaserJet Tank MFP 2602-2606 series (19 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+HP ; OfficeJet 200 Mobile Printer series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2016 ; oui : ipp ; P
+HP ; OfficeJet 250 Mobile All-in-One Printer series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2016 ; oui : ipp ; P
+HP ; OfficeJet 5200 All-in-One Printer series (96 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; OfficeJet Pro 6970 All-in-One Printer Series (22 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; OfficeJet Pro 7730 Wide Format All-in-One Printer series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; OfficeJet Pro 7740 Wide Format All-in-One Printer series (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; OfficeJet Pro 8030 All-in-One Printer series (18 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2019 ; oui : ipp ; P
+HP ; OfficeJet Pro 8030e All-in-One Printer series (11 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+HP ; OfficeJet Pro 8130e series (24 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; OfficeJet Pro 8710 All-in-One Printer series (9 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2016 ; oui : ipp ; P
+HP ; OfficeJet Pro 8720 (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2016 ; oui : ipp ; P
+HP ; OfficeJet Pro 8720 All-in-One Printer series (5 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2016 ; oui : ipp ; P
+HP ; OfficeJet Pro 9020 All-in-One Printer series (17 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2019 ; oui : ipp ; P
+HP ; OfficeJet Pro 9020e All-in-One Printer series (11 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+HP ; OfficeJet Pro 9130b Series (35 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; OfficeJet Pro 9730e Series (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; PageWide Pro 777 Multifunction Printer series (12 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; Photo 7800 All-in-One Printer series (91 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2017 ; oui : ipp ; P
+HP ; Smart Tank 210-220 series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+HP ; Smart Tank 4900 (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+HP ; Smart Tank 4900r (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+HP ; Smart Tank 580-590 series (18 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+HP ; Smart Tank 7000 series (28 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+HP ; Smart Tank 7300 series (15 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+HP ; Smart Tank 7600 series (10 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+HP ; Smart Tank 7600r series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+HP ; Smart Tank Plus 550 Wireless All-in-One series (14 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+HP ; Smart Tank Plus 650 Wireless All-in-One series (22 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+HP ; Tango series (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2018 ; oui : ipp ; P
+Lexmark ; 2016 Color 8 Series (18 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+Lexmark ; 2016 Color 9 Series (15 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+Lexmark ; 2018 Color 4/5/6 Series (18 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+Lexmark ; 2018 Mono 3/4/5/6 Series (12 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+Lexmark ; 2018 Mono 7/8 Series (34 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+Lexmark ; 2019 Color 200 Series (9 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+Lexmark ; 2019 Mono 2 Series (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+Lexmark ; 2019 Mono 3/4 Series (12 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+Lexmark ; 2020 Color 400 Series (4 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2020 ; oui : ipp ; P
+Lexmark ; 2022 Color 7 Series (8 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+Lexmark ; 2022 Color A3 Series (14 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+Lexmark ; 2022 Mono 4 Series+ (2 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Lexmark ; 2022 Mono A3 Series (2 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2021 ; oui : ipp ; P
+Lexmark ; 2023 Color 5/6 Series (7 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Lexmark ; 2023 Mono 6 Series (8 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Lexmark ; 9-Series (59 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2024 ; oui : ipp ; P
+OKI ; B513/B433 (2 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+OKI ; B842/B822 (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+OKI ; B843/B833 (3 modeles) ; noir et blanc ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+OKI ; C651 (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+OKI ; C844/C835/C834/C824 (13 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+OKI ; C846 (4 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Ricoh ; IJM C180F (2 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Ricoh ; Ricoh (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2026 ; oui : ipp ; P
+Samsung ; SL-J1780DW series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Samsung ; SL-J3260FW series (1 modele) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2025 ; oui : ipp ; P
+Samsung ; SL-T1680W series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2023 ; oui : ipp ; P
+Samsung ; SL-T2170W series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Samsung ; SL-T2270DW series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Samsung ; SL-T2270FW series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P
+Samsung ; SL-T2270W series (3 modeles) ; couleur ; PWG Raster par IPP (certifie IPP Everywhere) ; reseau, IPP ; 2022 ; oui : ipp ; P

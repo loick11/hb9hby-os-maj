@@ -1,0 +1,5 @@
+Bienvenue dans HB9HBY OS !
+
+Ce fichier vient du dossier programmes/extra/.
+Tout fichier place dans ce dossier (y compris vos propres .exe 32 bits)
+est ajoute au systeme a la prochaine construction de l image ISO.
