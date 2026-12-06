@@ -1,0 +1,20 @@
+HB9HBY OS
+Copyright (c) 2026 HB9HBY. Tous droits reserves. All rights reserved.
+
+FRANCAIS
+Ce logiciel vous est fourni uniquement pour l'utiliser tel quel. Il est INTERDIT de :
+  - le desassembler, le decompiler ou en faire de la retro-ingenierie ;
+  - le copier, le redistribuer, le vendre, le louer ou le preter ;
+  - en extraire tout ou partie, ou s'en inspirer pour un autre logiciel.
+Le code source n'est pas public et reste la propriete de l'auteur. Aucune garantie :
+le logiciel est fourni « tel quel », l'auteur n'est pas responsable d'un eventuel dommage.
+
+ENGLISH
+This software is provided to you only to run as-is. You MAY NOT:
+  - disassemble, decompile or reverse engineer it;
+  - copy, redistribute, sell, rent or lend it;
+  - extract any part of it, or derive another work from it.
+The source code is private and remains the property of the author. No warranty:
+the software is provided "as is", the author is not liable for any damage.
+
+Contact : loick@hb9hby.ch
