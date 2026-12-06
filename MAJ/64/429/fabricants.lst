@@ -1,0 +1,10 @@
+HB9HBY-OS-FABRICANTS 1
+revision=1
+date=2026-12-05
+# Liste de confiance des pilotes reseau de fabricant (kernel/arch64/pilsig.c, pilfab.c). Lignes possibles :
+#   confiance=<SHA-256 du .sys> <nom du .sys> <version>   pilote essaye avec HB9HBY OS : charge sans autre question
+#   noire=<SHA-256 du .sys>                               pilote refuse (connu comme dangereux)
+#   noire-version=<nom du .sys> <version>                 versions plus anciennes refusees
+# Le systeme ne la lit que signee par les cles des mises a jour (tools/signe-fabricants.py) ; sans signature valable,
+# tout pilote signe par son fabricant est en mode experimental (accord de l'administrateur).
+fin
