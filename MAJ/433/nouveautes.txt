@@ -1,0 +1,54 @@
+# HB9HBY OS : les nouveautés de chaque révision, montrées UNE FOIS sur le bureau après la mise à jour
+# (programme « Nouveautés », programmes/src/nouveautes.c). Ce fichier part avec le système : image et mise à jour signée.
+#
+# Comment l'écrire (une révision = un bloc, la plus récente en haut) :
+#   [433] 2026-12-08                  le numéro de la révision, puis sa date (année-mois-jour)
+#   nouveau: NOM — phrase             une nouveauté : son nom, un tiret long (ou « - » entre deux espaces), une phrase
+#   correctif: phrase                 un défaut corrigé
+#   echec: phrase                     ce qui n'a pas marché ; la fenêtre ajoute « réglé dans la prochaine mise à jour »
+#   en: sentence                      facultatif, sous une ligne : la même en anglais (gardée pour plus tard : le
+#                                     système n'a pas encore de réglage de langue, ces lignes ne sont pas montrées)
+# Une phrase tient sur UNE ligne du fichier (400 caractères au plus) ; la fenêtre la coupe elle-même.
+# Des mots simples : logiciels, mémoire, vitesse. Pas de mots de technicien.
+# Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
+# Les lignes qui commencent par # ne sont pas lues.
+
+[433] 2026-12-07
+nouveau: Fenêtre des nouveautés — après chaque mise à jour, cette fenêtre dit une fois ce qui a changé. Vous la retrouvez dans le menu Démarrer et dans Paramètres, page « Mise à jour ».
+correctif: Les ordinateurs d'essai de HB9HBY ne sont plus comptés avec les vôtres et n'envoient plus de rapports : le nombre d'utilisateurs et les rapports sont maintenant exacts.
+correctif: Firefox ne signale plus à tort des fichiers manquants dans les rapports techniques.
+
+[432] 2026-12-07
+nouveau: Logiciels plus rapides à ouvrir — en mode 64 bits, Fldigi s'ouvre en moins d'une seconde (5 avant), WSJT-X en 2 secondes (10 avant), JS8Call et TQSL en moins d'une seconde ; la fenêtre de Firefox arrive en 1 à 2 secondes.
+  en: Software opens faster — in 64-bit mode Fldigi opens in under a second (5 before), WSJT-X in 2 seconds (10 before), JS8Call and TQSL in under a second.
+nouveau: Moins de mémoire utilisée — Fldigi prend moitié moins de mémoire, WSJT-X un quart de moins.
+nouveau: Disque moins sollicité — ce qui a déjà été lu sur le disque reste en mémoire tant qu'elle est libre : la deuxième ouverture d'un logiciel est bien plus rapide.
+correctif: TQSL ne se ferme plus tout seul quand beaucoup de logiciels ont été ouverts avant lui.
+
+[431] 2026-12-07
+nouveau: Firefox fluide en mode 64 bits — il prend trois fois moins de mémoire et s'ouvre deux fois plus vite.
+nouveau: Fond d'écran HB9HBY — avec votre indicatif, votre locator et le numéro de la révision.
+nouveau: Vraies icônes — chaque logiciel a son icône sur le bureau, dans le menu Démarrer et dans la barre des tâches.
+nouveau: Mises à jour urgentes — une mise à jour de sécurité importante s'installe dans l'heure : vous choisissez « maintenant » ou « dans 1 heure ».
+correctif: L'ordinateur ne se fige plus quand la mémoire manque : le logiciel trop gourmand reçoit un message, le bureau continue de répondre.
+correctif: Fldigi et JS8Call s'ouvrent par leur icône en mode 64 bits.
+correctif: Plus de fenêtre en double après la question des rapports techniques.
+correctif: Le clavier, l'heure et l'indicatif réglés sont appliqués dès le démarrage en mode 64 bits.
+
+[430] 2026-12-06
+nouveau: Mise à jour sans Internet — le fichier .zip de la mise à jour se lit tel quel sur une clé USB ou un téléphone, même rangé dans un dossier.
+correctif: Clavier et souris USB des ordinateurs de 2009-2010 (par exemple Acer Aspire X3810) : ils répondent maintenant dès le démarrage.
+correctif: La mise à jour se fait aussi en mode Dépannage, sans redémarrage imposé.
+correctif: Revenir à la version précédente et installer depuis un disque marchent aussi sur un ordinateur qui a très peu de mémoire.
+
+[429] 2026-12-06
+nouveau: Mode 64 bits d'office — le système démarre en 64 bits sur les ordinateurs qui le permettent, et de lui-même en 32 bits sur les plus anciens.
+nouveau: VarAC et OpsLog en mode 64 bits — ils s'ouvrent et restent ouverts pendant la connexion.
+nouveau: Pilotes à la demande — le système va chercher lui-même le pilote qui manque à votre matériel, sur hb9hby.ch.
+nouveau: Plusieurs icônes à la fois — sur le bureau, tirez un rectangle ou gardez Ctrl enfoncé pour choisir plusieurs icônes, les déplacer ensemble ou les supprimer.
+nouveau: Écrans — la taille d'image de votre écran est choisie d'elle-même au démarrage.
+nouveau: Wi-Fi — cartes Qualcomm récentes (WCN6855 et WCN7850).
+nouveau: Son — cartes Ensoniq AudioPCI.
+correctif: Ports COM partagés entre deux logiciels : plus de données perdues.
+correctif: La mise à jour marche aussi avec peu de mémoire, et le dit clairement quand il en manque.
+correctif: Paramètres : la case « Compter cette machine » ne recouvre plus le bouton « Fermer ».
