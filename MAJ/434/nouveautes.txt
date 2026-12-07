@@ -13,6 +13,9 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[434] 2026-12-07
+correctif: Le compteur anonyme des machines est toujours actif : il compte seulement les ordinateurs qui utilisent HB9HBY OS (un numéro tiré au hasard, la révision, 32 ou 64 bits), sans rien savoir de vous.
+
 [433] 2026-12-07
 nouveau: Fenêtre des nouveautés — après chaque mise à jour, cette fenêtre dit une fois ce qui a changé. Vous la retrouvez dans le menu Démarrer et dans Paramètres, page « Mise à jour ».
 correctif: Les ordinateurs d'essai de HB9HBY ne sont plus comptés avec les vôtres et n'envoient plus de rapports : le nombre d'utilisateurs et les rapports sont maintenant exacts.
