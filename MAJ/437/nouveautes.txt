@@ -13,6 +13,12 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[437] 2026-12-08
+nouveau: Bouton Démarrer au H de HB9HBY — le bouton en bas à gauche de la barre des tâches porte maintenant un H blanc sur son carré bleu, à la place du rond.
+correctif: Dans Dépannage, le bouton « Envoyer le journal maintenant » ne cache plus le bouton « Actualiser » : quand la fenêtre est étroite, les deux boutons des rapports passent sur leur propre ligne.
+correctif: Dans Paramètres, la phrase de la page « Ce qui manque » n'est plus coupée, et les trois pages ont la même marge à gauche et à droite.
+correctif: Le Panneau de configuration est plus aéré : les liens d'une catégorie ne touchent plus le titre de la catégorie du dessous. Les boutons de la fenêtre Ordinateur et de la question des rapports sont mieux alignés.
+
 [436] 2026-12-08
 correctif: Un ordinateur installé avec une ancienne image (révisions 427 et 428) démarre maintenant en 64 bits d'office après la mise à jour, si son processeur le permet : OpsLog en 64 bits, plus de cartes réseau reconnues et plus de vitesse. Rien ne change sur les vieux processeurs. Si vous choisissez vous-même la première ligne du menu (32 bits) ensuite, l'ancien menu revient.
 
