@@ -13,6 +13,9 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[438] 2026-12-08
+correctif: Les anciens logiciels qui demandent la bibliothèque « olepro32 » (Swisslog, par exemple) la trouvent maintenant : le système la fournit, pour leurs images, leurs polices et leurs couleurs.
+
 [437] 2026-12-08
 nouveau: Bouton Démarrer au H de HB9HBY — le bouton en bas à gauche de la barre des tâches porte maintenant un H blanc sur son carré bleu, à la place du rond.
 correctif: Dans Dépannage, le bouton « Envoyer le journal maintenant » ne cache plus le bouton « Actualiser » : quand la fenêtre est étroite, les deux boutons des rapports passent sur leur propre ligne.
