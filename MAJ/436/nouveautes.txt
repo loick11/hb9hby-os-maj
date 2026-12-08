@@ -13,6 +13,9 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[436] 2026-12-08
+correctif: Un ordinateur installé avec une ancienne image (révisions 427 et 428) démarre maintenant en 64 bits d'office après la mise à jour, si son processeur le permet : OpsLog en 64 bits, plus de cartes réseau reconnues et plus de vitesse. Rien ne change sur les vieux processeurs. Si vous choisissez vous-même la première ligne du menu (32 bits) ensuite, l'ancien menu revient.
+
 [435] 2026-12-07
 correctif: Swisslog ne plante plus au démarrage : onze fonctions qui lui manquaient sont ajoutées. Il lui faut encore le moteur de bases de données de ses carnets pour s'ouvrir complètement.
 correctif: Plusieurs logiciels écrits avec les mêmes outils que Swisslog démarrent mieux (dossiers, échanges entre programmes, version du système).
