@@ -13,6 +13,11 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[439] 2026-12-08
+nouveau: Rappel d'installation — quand vous essayez HB9HBY OS depuis l'image (CD, DVD), sans l'avoir installé, une fenêtre vous rappelle une fois, après Bienvenue, que vos logiciels radio ont besoin de l'installation pour garder leurs réglages ; le bouton « Installer maintenant » ouvre l'installation.
+correctif: Copiée sur une clé USB (avec Rufus ou balenaEtcher, par exemple), l'image de HB9HBY OS est maintenant reconnue comme sur un CD : l'icône « Installer HB9HBY OS » et le rappel d'installation apparaissent, et l'installation part de la clé sans jamais la proposer comme disque où installer. Une fois le système installé, ni l'un ni l'autre ne s'affichent plus.
+correctif: Système 64 bits : le navigateur intégré d'OpsLog (WebView2) ne s'arrête plus au démarrage : il reçoit maintenant les vraies limites de sa mémoire de travail (« GetCurrentThreadStackLimits »), et la bibliothèque facultative « edputil » qu'OpsLog demande n'est plus signalée comme manquante.
+
 [438] 2026-12-08
 correctif: Les anciens logiciels qui demandent la bibliothèque « olepro32 » (Swisslog, par exemple) la trouvent maintenant : le système la fournit, pour leurs images, leurs polices et leurs couleurs.
 
