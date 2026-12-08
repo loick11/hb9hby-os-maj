@@ -13,6 +13,10 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[435] 2026-12-07
+correctif: Swisslog ne plante plus au démarrage : onze fonctions qui lui manquaient sont ajoutées. Il lui faut encore le moteur de bases de données de ses carnets pour s'ouvrir complètement.
+correctif: Plusieurs logiciels écrits avec les mêmes outils que Swisslog démarrent mieux (dossiers, échanges entre programmes, version du système).
+
 [434] 2026-12-07
 correctif: Le compteur anonyme des machines est toujours actif : il compte seulement les ordinateurs qui utilisent HB9HBY OS (un numéro tiré au hasard, la révision, 32 ou 64 bits), sans rien savoir de vous.
 
