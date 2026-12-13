@@ -13,6 +13,26 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[442] 2026-12-13
+nouveau: Swisslog — le carnet de trafic s'ouvre en entier : vous retrouvez vos contacts, vous en saisissez de nouveaux, et une copie de sûreté est faite avant la première écriture. Le rapport DXCC des statistiques s'affiche, et la fréquence et le mode de la radio arrivent dans le carnet. Essayé dans une machine virtuelle avec une radio simulée. Pas encore au point : l'impression, la commande de la radio depuis Swisslog et le tableau du DX cluster ; LoTW et eQSL ne sont pas encore essayés.
+en: Swisslog — the logbook now opens completely: you find your contacts, you enter new ones, and a safety copy is made before the first change. The DXCC statistics report is displayed, and the radio's frequency and mode reach the log. Tried in a virtual machine with a simulated radio. Not ready yet: printing, controlling the radio from Swisslog and the DX cluster table; LoTW and eQSL have not been tried yet.
+nouveau: Tous les cœurs — dans le Gestionnaire des tâches (Ctrl+Maj+Échap), onglet « Performances », le bouton « Tous les cœurs » montre la charge de chaque cœur du processeur. La charge d'ensemble compte maintenant tous les cœurs, plus seulement le premier.
+en: All cores — in Task Manager (Ctrl+Shift+Esc), "Performance" tab, the "All cores" button shows the load of each processor core. The overall load now counts all cores, no longer only the first one.
+correctif: Affichage des logiciels : les images des boutons sont en couleurs, le texte ne déborde plus sur la fenêtre voisine, les longs menus restent ouverts et un clic dans une fenêtre interne la passe devant.
+en: Program display: button images are in colour, text no longer spills over the neighbouring window, long menus stay open, and clicking an inner window brings it to the front.
+correctif: Ports série COM3 et COM4 : la réception ne s'arrête plus quand un autre port sert en même temps.
+en: Serial ports COM3 and COM4: reception no longer stops when another port is used at the same time.
+correctif: Les logiciels qui gardent leurs données dans un fichier .mdb ouvrent maintenant les vues larges, les unions et les requêtes imbriquées.
+en: Programs that keep their data in an .mdb file can now open wide views, unions and nested queries.
+correctif: Le bureau arrive un peu plus vite au démarrage : les icônes des logiciels sont prêtes en 0,04 seconde au lieu de 0,24 (mesuré dans une machine virtuelle).
+en: The desktop appears a little sooner at startup: program icons are ready in 0.04 seconds instead of 0.24 (measured in a virtual machine).
+correctif: Le contrôle anti-virus, toujours refait à chaque ouverture, est environ six fois plus rapide sur les processeurs récents (Fldigi : 10 millièmes de seconde au lieu de 60).
+en: The virus check, still done at every opening, is about six times faster on recent processors (Fldigi: 10 thousandths of a second instead of 60).
+correctif: Firefox peut de nouveau envoyer son rapport quand il plante ; des programmes récents qui en lancent un autre et lisent sa réponse marchent aussi.
+en: Firefox can send its report again when it crashes; recent programs that start another program and read its answer now work too.
+correctif: Dans une machine virtuelle, le port de communication virtio n'est plus affiché « sans pilote » : il n'en a pas besoin.
+en: In a virtual machine, the virtio communication port is no longer shown as "no driver": it does not need one.
+
 [441] 2026-12-13
 correctif: Avec beaucoup de processeurs, les logiciels s'ouvrent maintenant presque aussi vite qu'avec deux. Mesuré avec Firefox dans une machine virtuelle, première ouverture : fenêtre en 3,7 s au lieu de 20,6 s avec 24 processeurs, 3,3 s au lieu de 5,4 s avec 16. Au repos, les processeurs inutilisés dorment vraiment.
 en: With many processors, programs now open almost as fast as with two. Measured with Firefox in a virtual machine, first opening: window in 3.7 s instead of 20.6 s with 24 processors, 3.3 s instead of 5.4 s with 16. When idle, unused processors really sleep.
