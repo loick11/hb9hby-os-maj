@@ -13,6 +13,12 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[443] 2026-12-13
+nouveau: Wi-Fi — les clés USB Realtek RTL8821CU et RTL8811CU (souvent avec Bluetooth) ont leur pilote. Essayé avec une clé simulée, pas encore avec une vraie : vos rapports anonymes nous le diront.
+en: Wi-Fi — Realtek RTL8821CU and RTL8811CU USB adapters (often with Bluetooth) now have a driver. Tried with a simulated adapter, not yet with a real one: your anonymous reports will tell us.
+correctif: Système 32 bits : une carte ou une clé Wi-Fi Realtek pouvait arrêter l'ordinateur pendant sa mise en route.
+en: 32-bit system: a Realtek Wi-Fi card or adapter could stop the computer while starting up.
+
 [442] 2026-12-13
 nouveau: Swisslog — le carnet de trafic s'ouvre en entier : vous retrouvez vos contacts, vous en saisissez de nouveaux, et une copie de sûreté est faite avant la première écriture. Le rapport DXCC des statistiques s'affiche, et la fréquence et le mode de la radio arrivent dans le carnet. Essayé dans une machine virtuelle avec une radio simulée. Pas encore au point : l'impression, la commande de la radio depuis Swisslog et le tableau du DX cluster ; LoTW et eQSL ne sont pas encore essayés.
 en: Swisslog — the logbook now opens completely: you find your contacts, you enter new ones, and a safety copy is made before the first change. The DXCC statistics report is displayed, and the radio's frequency and mode reach the log. Tried in a virtual machine with a simulated radio. Not ready yet: printing, controlling the radio from Swisslog and the DX cluster table; LoTW and eQSL have not been tried yet.
