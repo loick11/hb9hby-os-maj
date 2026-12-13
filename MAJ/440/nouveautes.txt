@@ -1,0 +1,114 @@
+# HB9HBY OS : les nouveautés de chaque révision, montrées UNE FOIS sur le bureau après la mise à jour
+# (programme « Nouveautés », programmes/src/nouveautes.c). Ce fichier part avec le système : image et mise à jour signée.
+#
+# Comment l'écrire (une révision = un bloc, la plus récente en haut) :
+#   [433] 2026-12-08                  le numéro de la révision, puis sa date (année-mois-jour)
+#   nouveau: NOM — phrase             une nouveauté : son nom, un tiret long (ou « - » entre deux espaces), une phrase
+#   correctif: phrase                 un défaut corrigé
+#   echec: phrase                     ce qui n'a pas marché ; la fenêtre ajoute « réglé dans la prochaine mise à jour »
+#   en: sentence                      facultatif, sous une ligne : la même en anglais, montrée quand la langue du
+#                                     système est l'anglais (Paramètres, « Langue / Language »)
+# Une phrase tient sur UNE ligne du fichier (400 caractères au plus) ; la fenêtre la coupe elle-même.
+# Des mots simples : logiciels, mémoire, vitesse. Pas de mots de technicien.
+# Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
+# Les lignes qui commencent par # ne sont pas lues.
+
+[440] 2026-12-13
+nouveau: Système en anglais — HB9HBY OS peut s'afficher en anglais : choisissez « English » dans la fenêtre Bienvenue (en haut à droite) ou dans Paramètres (« Langue / Language »). Le bureau, le menu Démarrer, les fenêtres du système et les logiciels radio fournis passent à l'anglais ; le français reste la langue d'office.
+en: English system — HB9HBY OS can now be shown in English: pick "English" in the Welcome window (top right) or in Settings ("Langue / Language"). The desktop, the Start menu, the system windows and the supplied ham radio programs switch to English; French stays the default.
+nouveau: Disques des machines virtuelles — dans une machine virtuelle Proxmox, QEMU ou VMware, HB9HBY OS voit maintenant les disques branchés sur les contrôleurs « VirtIO SCSI », « LSI 53C895A » (celui que Proxmox choisit d'office) et « VMware PVSCSI » : on peut y installer le système et démarrer dessus. Avant, aucun disque n'apparaissait.
+en: Virtual machine disks — in a Proxmox, QEMU or VMware virtual machine, HB9HBY OS now sees the disks attached to the "VirtIO SCSI", "LSI 53C895A" (the Proxmox default) and "VMware PVSCSI" controllers: the system can be installed on them and started from them. Before, no disk showed up.
+nouveau: Écrans larges — sur un écran large (16:9), l'image est en 16:9 : 1920 × 1080, 1600 × 900, 1366 × 768 ou 1280 × 720 selon l'écran ; fond d'écran et fenêtres bien cadrés.
+en: Wide screens — on a wide (16:9) screen the picture is 16:9: 1920 × 1080, 1600 × 900, 1366 × 768 or 1280 × 720 depending on the screen; wallpaper and windows fit properly.
+nouveau: Clavier — avec une image neuve, au tout premier démarrage sur un PC récent (UEFI), le clavier suit la langue réglée dans l'ordinateur (français ou allemand de Suisse, français, allemand, italien…). Sans indication : clavier suisse romand, comme avant. Votre choix dans Bienvenue ou Paramètres passe toujours avant.
+en: Keyboard — with a fresh image, at the very first start on a recent (UEFI) PC, the keyboard follows the language set in the computer (Swiss French or Swiss German, French, German, Italian…). With no hint: Swiss French keyboard, as before. Your choice in Welcome or Settings always comes first.
+nouveau: Ping pour les logiciels — Swisslog et d'autres logiciels peuvent tester la liaison réseau.
+en: Ping for programs — Swisslog and other programs can test the network link.
+nouveau: Menu de démarrage dans les deux langues — avec une image neuve, les lignes du menu de démarrage se lisent en français et en anglais.
+en: Boot menu in both languages — with a fresh image, the boot menu entries read in French and in English.
+correctif: Les logiciels s'ouvrent plus vite la première fois, surtout les gros (Firefox : presque deux fois plus vite sur une petite machine) : le disque est lu par grands morceaux, en avance. Le démarrage est aussi un peu plus rapide sur les disques IDE et dans les machines virtuelles.
+en: Programs open faster the first time, especially the big ones (Firefox: almost twice as fast on a small machine): the disk is read in large pieces, ahead of need. Startup is also a little faster on IDE disks and in virtual machines.
+correctif: Dans certaines machines virtuelles (VMware Workstation), l'ordinateur pouvait rester figé au redémarrage, par exemple après une mise à jour. Le système essaie maintenant plusieurs façons de redémarrer, de la plus douce à la plus forte.
+en: In some virtual machines (VMware Workstation) the computer could freeze on restart, for example after an update. The system now tries several ways to restart, from the gentlest to the strongest.
+correctif: Firefox — son outil de mise à jour ne plante plus sous le système 64 bits. Firefox ne se met plus à jour tout seul : c'est HB9HBY OS qui livre ses nouvelles versions.
+en: Firefox — its update tool no longer crashes under the 64-bit system. Firefox no longer updates itself: HB9HBY OS delivers its new versions.
+correctif: TQSL, RufzXP et d'autres logiciels ne réclament plus à tort le « .NET Framework » en se fermant.
+en: TQSL, RufzXP and other programs no longer wrongly ask for the ".NET Framework" when closing.
+correctif: Fldigi — les dates de fichiers et les fonctions qu'il demandait sont là.
+en: Fldigi — the file dates and the functions it asked for are now there.
+nouveau: Bases de données des logiciels — les carnets au format .mdb s'ouvrent, se lisent et s'écrivent. Swisslog démarre et met son carnet à niveau ; son ouverture complète est encore en cours d'essai. Avant d'écrire dans un carnet, le système en garde une copie à côté (« nom.sauvegarde-date »).
+en: Program databases — logbooks in the .mdb format can be opened, read and written. Swisslog starts and upgrades its logbook; its complete opening is still being tested. Before writing to a logbook, the system keeps a copy next to it ("name.sauvegarde-date").
+correctif: Swisslog ne plante plus au lancement sous le système 64 bits.
+en: Swisslog no longer crashes at launch under the 64-bit system.
+correctif: Une souris USB à puce Silicon Labs fonctionne (elle était prise pour un adaptateur série).
+en: A USB mouse with a Silicon Labs chip now works (it was mistaken for a serial adapter).
+correctif: Bluetooth — avec une clé Wi-Fi + Bluetooth Realtek RTL8821CU, le système n'annonce plus « Bluetooth (non géré) » pour la voie du son, et il nomme la partie Wi-Fi (pas encore prise en charge).
+en: Bluetooth — with a Realtek RTL8821CU Wi-Fi + Bluetooth stick, the system no longer reports "Bluetooth (not handled)" for the audio channel, and it names the Wi-Fi part (not supported yet).
+correctif: Le Gestionnaire de périphériques ne marque plus « sans pilote » le matériel qui n'en a pas besoin, ni la « mémoire ajustable » des machines virtuelles. Pour un contrôleur de disque que le système ne connaît pas, il indique lequel choisir dans les réglages de la machine virtuelle.
+en: The Device Manager no longer marks as "no driver" the hardware that needs none, nor the "adjustable memory" of virtual machines. For a disk controller the system does not know, it says which one to pick in the virtual machine settings.
+correctif: Les rapports anonymes n'envoient plus ce qui n'est pas un problème et disent sous quelle révision un événement a été noté.
+en: Anonymous reports no longer send what is not a problem, and they say under which revision an event was recorded.
+
+[439] 2026-12-08
+nouveau: Rappel d'installation — quand vous essayez HB9HBY OS depuis l'image (CD, DVD), sans l'avoir installé, une fenêtre vous rappelle une fois, après Bienvenue, que vos logiciels radio ont besoin de l'installation pour garder leurs réglages ; le bouton « Installer maintenant » ouvre l'installation.
+correctif: Copiée sur une clé USB (avec Rufus ou balenaEtcher, par exemple), l'image de HB9HBY OS est maintenant reconnue comme sur un CD : l'icône « Installer HB9HBY OS » et le rappel d'installation apparaissent, et l'installation part de la clé sans jamais la proposer comme disque où installer. Une fois le système installé, ni l'un ni l'autre ne s'affichent plus.
+correctif: Système 64 bits : le navigateur intégré d'OpsLog (WebView2) ne s'arrête plus au démarrage : il reçoit maintenant les vraies limites de sa mémoire de travail (« GetCurrentThreadStackLimits »), et la bibliothèque facultative « edputil » qu'OpsLog demande n'est plus signalée comme manquante.
+
+[438] 2026-12-08
+correctif: Les anciens logiciels qui demandent la bibliothèque « olepro32 » (Swisslog, par exemple) la trouvent maintenant : le système la fournit, pour leurs images, leurs polices et leurs couleurs.
+
+[437] 2026-12-08
+nouveau: Bouton Démarrer au H de HB9HBY — le bouton en bas à gauche de la barre des tâches porte maintenant un H blanc sur son carré bleu, à la place du rond.
+correctif: Dans Dépannage, le bouton « Envoyer le journal maintenant » ne cache plus le bouton « Actualiser » : quand la fenêtre est étroite, les deux boutons des rapports passent sur leur propre ligne.
+correctif: Dans Paramètres, la phrase de la page « Ce qui manque » n'est plus coupée, et les trois pages ont la même marge à gauche et à droite.
+correctif: Le Panneau de configuration est plus aéré : les liens d'une catégorie ne touchent plus le titre de la catégorie du dessous. Les boutons de la fenêtre Ordinateur et de la question des rapports sont mieux alignés.
+
+[436] 2026-12-08
+correctif: Un ordinateur installé avec une ancienne image (révisions 427 et 428) démarre maintenant en 64 bits d'office après la mise à jour, si son processeur le permet : OpsLog en 64 bits, plus de cartes réseau reconnues et plus de vitesse. Rien ne change sur les vieux processeurs. Si vous choisissez vous-même la première ligne du menu (32 bits) ensuite, l'ancien menu revient.
+
+[435] 2026-12-07
+correctif: Swisslog ne plante plus au démarrage : onze fonctions qui lui manquaient sont ajoutées. Il lui faut encore le moteur de bases de données de ses carnets pour s'ouvrir complètement.
+correctif: Plusieurs logiciels écrits avec les mêmes outils que Swisslog démarrent mieux (dossiers, échanges entre programmes, version du système).
+
+[434] 2026-12-07
+correctif: Le compteur anonyme des machines est toujours actif : il compte seulement les ordinateurs qui utilisent HB9HBY OS (un numéro tiré au hasard, la révision, 32 ou 64 bits), sans rien savoir de vous.
+
+[433] 2026-12-07
+nouveau: Fenêtre des nouveautés — après chaque mise à jour, cette fenêtre dit une fois ce qui a changé. Vous la retrouvez dans le menu Démarrer et dans Paramètres, page « Mise à jour ».
+correctif: Les ordinateurs d'essai de HB9HBY ne sont plus comptés avec les vôtres et n'envoient plus de rapports : le nombre d'utilisateurs et les rapports sont maintenant exacts.
+correctif: Firefox ne signale plus à tort des fichiers manquants dans les rapports techniques.
+
+[432] 2026-12-07
+nouveau: Logiciels plus rapides à ouvrir — en mode 64 bits, Fldigi s'ouvre en moins d'une seconde (5 avant), WSJT-X en 2 secondes (10 avant), JS8Call et TQSL en moins d'une seconde ; la fenêtre de Firefox arrive en 1 à 2 secondes.
+  en: Software opens faster — in 64-bit mode Fldigi opens in under a second (5 before), WSJT-X in 2 seconds (10 before), JS8Call and TQSL in under a second.
+nouveau: Moins de mémoire utilisée — Fldigi prend moitié moins de mémoire, WSJT-X un quart de moins.
+nouveau: Disque moins sollicité — ce qui a déjà été lu sur le disque reste en mémoire tant qu'elle est libre : la deuxième ouverture d'un logiciel est bien plus rapide.
+correctif: TQSL ne se ferme plus tout seul quand beaucoup de logiciels ont été ouverts avant lui.
+
+[431] 2026-12-07
+nouveau: Firefox fluide en mode 64 bits — il prend trois fois moins de mémoire et s'ouvre deux fois plus vite.
+nouveau: Fond d'écran HB9HBY — avec votre indicatif, votre locator et le numéro de la révision.
+nouveau: Vraies icônes — chaque logiciel a son icône sur le bureau, dans le menu Démarrer et dans la barre des tâches.
+nouveau: Mises à jour urgentes — une mise à jour de sécurité importante s'installe dans l'heure : vous choisissez « maintenant » ou « dans 1 heure ».
+correctif: L'ordinateur ne se fige plus quand la mémoire manque : le logiciel trop gourmand reçoit un message, le bureau continue de répondre.
+correctif: Fldigi et JS8Call s'ouvrent par leur icône en mode 64 bits.
+correctif: Plus de fenêtre en double après la question des rapports techniques.
+correctif: Le clavier, l'heure et l'indicatif réglés sont appliqués dès le démarrage en mode 64 bits.
+
+[430] 2026-12-06
+nouveau: Mise à jour sans Internet — le fichier .zip de la mise à jour se lit tel quel sur une clé USB ou un téléphone, même rangé dans un dossier.
+correctif: Clavier et souris USB des ordinateurs de 2009-2010 (par exemple Acer Aspire X3810) : ils répondent maintenant dès le démarrage.
+correctif: La mise à jour se fait aussi en mode Dépannage, sans redémarrage imposé.
+correctif: Revenir à la version précédente et installer depuis un disque marchent aussi sur un ordinateur qui a très peu de mémoire.
+
+[429] 2026-12-06
+nouveau: Mode 64 bits d'office — le système démarre en 64 bits sur les ordinateurs qui le permettent, et de lui-même en 32 bits sur les plus anciens.
+nouveau: VarAC et OpsLog en mode 64 bits — ils s'ouvrent et restent ouverts pendant la connexion.
+nouveau: Pilotes à la demande — le système va chercher lui-même le pilote qui manque à votre matériel, sur hb9hby.ch.
+nouveau: Plusieurs icônes à la fois — sur le bureau, tirez un rectangle ou gardez Ctrl enfoncé pour choisir plusieurs icônes, les déplacer ensemble ou les supprimer.
+nouveau: Écrans — la taille d'image de votre écran est choisie d'elle-même au démarrage.
+nouveau: Wi-Fi — cartes Qualcomm récentes (WCN6855 et WCN7850).
+nouveau: Son — cartes Ensoniq AudioPCI.
+correctif: Ports COM partagés entre deux logiciels : plus de données perdues.
+correctif: La mise à jour marche aussi avec peu de mémoire, et le dit clairement quand il en manque.
+correctif: Paramètres : la case « Compter cette machine » ne recouvre plus le bouton « Fermer ».
