@@ -13,6 +13,20 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[441] 2026-12-13
+correctif: Avec beaucoup de processeurs, les logiciels s'ouvrent maintenant presque aussi vite qu'avec deux. Mesuré avec Firefox dans une machine virtuelle, première ouverture : fenêtre en 3,7 s au lieu de 20,6 s avec 24 processeurs, 3,3 s au lieu de 5,4 s avec 16. Au repos, les processeurs inutilisés dorment vraiment.
+en: With many processors, programs now open almost as fast as with two. Measured with Firefox in a virtual machine, first opening: window in 3.7 s instead of 20.6 s with 24 processors, 3.3 s instead of 5.4 s with 16. When idle, unused processors really sleep.
+correctif: Firefox fermé de force puis rouvert une dizaine de fois sans redémarrer l'ordinateur : il ne s'ouvrait plus, puis plus aucun logiciel (« mémoire insuffisante »). Réglé.
+en: Firefox force-closed and reopened about ten times without restarting the computer: it no longer opened, then no program did ("not enough memory"). Fixed.
+nouveau: Deuxième carte son — dans un ordinateur à deux cartes son, la seconde est reconnue et se choisit dans Son, « Sortie par défaut » (essayé dans une machine virtuelle).
+en: Second sound card — in a computer with two sound cards, the second one is recognised and can be picked in Sound, "Default output" (tried in a virtual machine).
+nouveau: Son par l'écran (HDMI / DisplayPort) — première étape, pas encore essayée sur un vrai PC : le système reconnaît la sortie son de la carte graphique. Avec une carte graphique Intel de 4e génération, il sait lui demander de mettre le son sur l'écran. Sur les autres ordinateurs, la sortie peut rester « prête, aucun écran avec son branché ».
+en: Sound through the display (HDMI / DisplayPort) — first step, not yet tried on a real PC: the system recognises the sound output of the graphics card. With 4th-generation Intel graphics, it can ask the card to put sound on the display. On other computers, the output may stay "ready, no display with sound connected".
+nouveau: Rapports anonymes — si vous les avez acceptés, le rapport dit maintenant aussi quel matériel fonctionne (modèles seulement, rien de personnel). La fenêtre des rapports montre ce qui part.
+en: Anonymous reports — if you accepted them, the report now also says which hardware works (models only, nothing personal). The reports window shows what is sent.
+correctif: Les nouveautés des révisions 429 à 439 se lisent aussi en anglais.
+en: What's new for revisions 429 to 439 can now be read in English too.
+
 [440] 2026-12-13
 nouveau: Système en anglais — HB9HBY OS peut s'afficher en anglais : choisissez « English » dans la fenêtre Bienvenue (en haut à droite) ou dans Paramètres (« Langue / Language »). Le bureau, le menu Démarrer, les fenêtres du système et les logiciels radio fournis passent à l'anglais ; le français reste la langue d'office.
 en: English system — HB9HBY OS can now be shown in English: pick "English" in the Welcome window (top right) or in Settings ("Langue / Language"). The desktop, the Start menu, the system windows and the supplied ham radio programs switch to English; French stays the default.
@@ -51,64 +65,104 @@ en: Anonymous reports no longer send what is not a problem, and they say under w
 
 [439] 2026-12-08
 nouveau: Rappel d'installation — quand vous essayez HB9HBY OS depuis l'image (CD, DVD), sans l'avoir installé, une fenêtre vous rappelle une fois, après Bienvenue, que vos logiciels radio ont besoin de l'installation pour garder leurs réglages ; le bouton « Installer maintenant » ouvre l'installation.
+en: Installation reminder — when you try HB9HBY OS from the image (CD, DVD) without installing it, a window reminds you once, after Welcome, that your radio software needs the installation to keep its settings; the "Install now" button opens the installation.
 correctif: Copiée sur une clé USB (avec Rufus ou balenaEtcher, par exemple), l'image de HB9HBY OS est maintenant reconnue comme sur un CD : l'icône « Installer HB9HBY OS » et le rappel d'installation apparaissent, et l'installation part de la clé sans jamais la proposer comme disque où installer. Une fois le système installé, ni l'un ni l'autre ne s'affichent plus.
+en: Copied to a USB stick (with Rufus or balenaEtcher, for example), the HB9HBY OS image is now recognized just like on a CD: the "Install HB9HBY OS" icon and the installation reminder appear, and the installation starts from the stick without ever offering it as the disk to install to. Once the system is installed, neither of them is shown any more.
 correctif: Système 64 bits : le navigateur intégré d'OpsLog (WebView2) ne s'arrête plus au démarrage : il reçoit maintenant les vraies limites de sa mémoire de travail (« GetCurrentThreadStackLimits »), et la bibliothèque facultative « edputil » qu'OpsLog demande n'est plus signalée comme manquante.
+en: 64-bit system: the built-in web view of OpsLog (WebView2) no longer stops at startup: it now gets the real limits of its working memory, and the optional library "edputil" that OpsLog asks for is no longer reported as missing.
 
 [438] 2026-12-08
 correctif: Les anciens logiciels qui demandent la bibliothèque « olepro32 » (Swisslog, par exemple) la trouvent maintenant : le système la fournit, pour leurs images, leurs polices et leurs couleurs.
+en: Older programs that ask for the "olepro32" library (Swisslog, for example) now find it: the system provides it, for their pictures, fonts and colours.
 
 [437] 2026-12-08
 nouveau: Bouton Démarrer au H de HB9HBY — le bouton en bas à gauche de la barre des tâches porte maintenant un H blanc sur son carré bleu, à la place du rond.
+en: Start button with the H of HB9HBY — the button at the bottom left of the taskbar now shows a white H on its blue square, instead of the circle.
 correctif: Dans Dépannage, le bouton « Envoyer le journal maintenant » ne cache plus le bouton « Actualiser » : quand la fenêtre est étroite, les deux boutons des rapports passent sur leur propre ligne.
+en: In Troubleshooting, the "Send the log now" button no longer hides the "Refresh" button: when the window is narrow, the two report buttons move to their own line.
 correctif: Dans Paramètres, la phrase de la page « Ce qui manque » n'est plus coupée, et les trois pages ont la même marge à gauche et à droite.
+en: In Settings, the sentence on the "What is missing" page is no longer cut off, and the three pages have the same margin on the left and on the right.
 correctif: Le Panneau de configuration est plus aéré : les liens d'une catégorie ne touchent plus le titre de la catégorie du dessous. Les boutons de la fenêtre Ordinateur et de la question des rapports sont mieux alignés.
+en: The Control panel has more room: the links of a category no longer touch the title of the category below. The buttons of the Computer window and of the reports question are better aligned.
 
 [436] 2026-12-08
 correctif: Un ordinateur installé avec une ancienne image (révisions 427 et 428) démarre maintenant en 64 bits d'office après la mise à jour, si son processeur le permet : OpsLog en 64 bits, plus de cartes réseau reconnues et plus de vitesse. Rien ne change sur les vieux processeurs. Si vous choisissez vous-même la première ligne du menu (32 bits) ensuite, l'ancien menu revient.
+en: A computer installed from an old image (revisions 427 and 428) now starts in 64-bit mode by default after the update, if its processor allows it: OpsLog in 64 bits, more network cards recognized and more speed. Nothing changes on old processors. If you later choose the first line of the menu (32 bits) yourself, the old menu comes back.
 
 [435] 2026-12-07
 correctif: Swisslog ne plante plus au démarrage : onze fonctions qui lui manquaient sont ajoutées. Il lui faut encore le moteur de bases de données de ses carnets pour s'ouvrir complètement.
+en: Swisslog no longer crashes at startup: eleven functions it was missing have been added. It still needs the database engine of its logbooks to open completely.
 correctif: Plusieurs logiciels écrits avec les mêmes outils que Swisslog démarrent mieux (dossiers, échanges entre programmes, version du système).
+en: Several programs written with the same tools as Swisslog start better (folders, exchanges between programs, system version).
 
 [434] 2026-12-07
 correctif: Le compteur anonyme des machines est toujours actif : il compte seulement les ordinateurs qui utilisent HB9HBY OS (un numéro tiré au hasard, la révision, 32 ou 64 bits), sans rien savoir de vous.
+en: The anonymous machine counter is always on: it only counts the computers that use HB9HBY OS (a number drawn at random, the revision, 32 or 64 bits), and knows nothing about you.
 
 [433] 2026-12-07
 nouveau: Fenêtre des nouveautés — après chaque mise à jour, cette fenêtre dit une fois ce qui a changé. Vous la retrouvez dans le menu Démarrer et dans Paramètres, page « Mise à jour ».
+en: What's new window — after each update, this window tells you once what has changed. You can find it again in the Start menu and in Settings, "Update" page.
 correctif: Les ordinateurs d'essai de HB9HBY ne sont plus comptés avec les vôtres et n'envoient plus de rapports : le nombre d'utilisateurs et les rapports sont maintenant exacts.
+en: HB9HBY's test computers are no longer counted with yours and no longer send reports: the number of users and the reports are now exact.
 correctif: Firefox ne signale plus à tort des fichiers manquants dans les rapports techniques.
+en: Firefox no longer wrongly reports missing files in the technical reports.
 
 [432] 2026-12-07
 nouveau: Logiciels plus rapides à ouvrir — en mode 64 bits, Fldigi s'ouvre en moins d'une seconde (5 avant), WSJT-X en 2 secondes (10 avant), JS8Call et TQSL en moins d'une seconde ; la fenêtre de Firefox arrive en 1 à 2 secondes.
-  en: Software opens faster — in 64-bit mode Fldigi opens in under a second (5 before), WSJT-X in 2 seconds (10 before), JS8Call and TQSL in under a second.
+en: Software opens faster — in 64-bit mode Fldigi opens in under a second (5 before), WSJT-X in 2 seconds (10 before), JS8Call and TQSL in under a second; the Firefox window appears in 1 to 2 seconds.
 nouveau: Moins de mémoire utilisée — Fldigi prend moitié moins de mémoire, WSJT-X un quart de moins.
+en: Less memory used — Fldigi takes half as much memory, WSJT-X a quarter less.
 nouveau: Disque moins sollicité — ce qui a déjà été lu sur le disque reste en mémoire tant qu'elle est libre : la deuxième ouverture d'un logiciel est bien plus rapide.
+en: Less disk activity — what has already been read from the disk stays in memory as long as it is free: opening a program a second time is much faster.
 correctif: TQSL ne se ferme plus tout seul quand beaucoup de logiciels ont été ouverts avant lui.
+en: TQSL no longer closes by itself when many programs were opened before it.
 
 [431] 2026-12-07
 nouveau: Firefox fluide en mode 64 bits — il prend trois fois moins de mémoire et s'ouvre deux fois plus vite.
+en: Smooth Firefox in 64-bit mode — it takes three times less memory and opens twice as fast.
 nouveau: Fond d'écran HB9HBY — avec votre indicatif, votre locator et le numéro de la révision.
+en: HB9HBY wallpaper — with your callsign, your locator and the revision number.
 nouveau: Vraies icônes — chaque logiciel a son icône sur le bureau, dans le menu Démarrer et dans la barre des tâches.
+en: Real icons — each program has its icon on the desktop, in the Start menu and in the taskbar.
 nouveau: Mises à jour urgentes — une mise à jour de sécurité importante s'installe dans l'heure : vous choisissez « maintenant » ou « dans 1 heure ».
+en: Urgent updates — an important security update is installed within the hour: you choose "now" or "in 1 hour".
 correctif: L'ordinateur ne se fige plus quand la mémoire manque : le logiciel trop gourmand reçoit un message, le bureau continue de répondre.
+en: The computer no longer freezes when memory runs short: the greedy program gets a message, the desktop keeps responding.
 correctif: Fldigi et JS8Call s'ouvrent par leur icône en mode 64 bits.
+en: Fldigi and JS8Call open from their icon in 64-bit mode.
 correctif: Plus de fenêtre en double après la question des rapports techniques.
+en: No more duplicate window after the question about technical reports.
 correctif: Le clavier, l'heure et l'indicatif réglés sont appliqués dès le démarrage en mode 64 bits.
+en: The keyboard, time and callsign you set are applied right from startup in 64-bit mode.
 
 [430] 2026-12-06
 nouveau: Mise à jour sans Internet — le fichier .zip de la mise à jour se lit tel quel sur une clé USB ou un téléphone, même rangé dans un dossier.
+en: Update without Internet — the .zip file of the update is read as is from a USB stick or a phone, even when stored in a folder.
 correctif: Clavier et souris USB des ordinateurs de 2009-2010 (par exemple Acer Aspire X3810) : ils répondent maintenant dès le démarrage.
+en: USB keyboards and mice on computers from 2009-2010 (for example Acer Aspire X3810): they now respond right from startup.
 correctif: La mise à jour se fait aussi en mode Dépannage, sans redémarrage imposé.
+en: Updating also works in Troubleshooting mode, without a forced restart.
 correctif: Revenir à la version précédente et installer depuis un disque marchent aussi sur un ordinateur qui a très peu de mémoire.
+en: Going back to the previous version and installing from a disk also work on a computer with very little memory.
 
 [429] 2026-12-06
 nouveau: Mode 64 bits d'office — le système démarre en 64 bits sur les ordinateurs qui le permettent, et de lui-même en 32 bits sur les plus anciens.
+en: 64-bit mode by default — the system starts in 64 bits on computers that allow it, and by itself in 32 bits on older ones.
 nouveau: VarAC et OpsLog en mode 64 bits — ils s'ouvrent et restent ouverts pendant la connexion.
+en: VarAC and OpsLog in 64-bit mode — they open and stay open while connected.
 nouveau: Pilotes à la demande — le système va chercher lui-même le pilote qui manque à votre matériel, sur hb9hby.ch.
+en: Drivers on demand — the system itself fetches the driver your hardware is missing, from hb9hby.ch.
 nouveau: Plusieurs icônes à la fois — sur le bureau, tirez un rectangle ou gardez Ctrl enfoncé pour choisir plusieurs icônes, les déplacer ensemble ou les supprimer.
+en: Several icons at once — on the desktop, drag a rectangle or hold Ctrl to choose several icons, move them together or remove them.
 nouveau: Écrans — la taille d'image de votre écran est choisie d'elle-même au démarrage.
+en: Displays — the picture size of your display is chosen automatically at startup.
 nouveau: Wi-Fi — cartes Qualcomm récentes (WCN6855 et WCN7850).
+en: Wi-Fi — recent Qualcomm cards (WCN6855 and WCN7850).
 nouveau: Son — cartes Ensoniq AudioPCI.
+en: Sound — Ensoniq AudioPCI cards.
 correctif: Ports COM partagés entre deux logiciels : plus de données perdues.
+en: COM ports shared between two programs: no more lost data.
 correctif: La mise à jour marche aussi avec peu de mémoire, et le dit clairement quand il en manque.
+en: Updating also works with little memory, and says so clearly when there is not enough.
 correctif: Paramètres : la case « Compter cette machine » ne recouvre plus le bouton « Fermer ».
+en: Settings: the "Count this machine" box no longer covers the "Close" button.
