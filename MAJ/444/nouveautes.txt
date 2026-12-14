@@ -13,6 +13,10 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[444] 2026-12-14
+correctif: Aperçus avant impression : Swisslog montre sa page et imprime la liste de vos contacts, avec ses titres et ses cases cochées.
+en: Print previews: Swisslog displays its page and prints your contact list, with its headings and ticked boxes.
+
 [443] 2026-12-13
 nouveau: Wi-Fi — les clés USB Realtek RTL8821CU et RTL8811CU (souvent avec Bluetooth) ont leur pilote. Essayé avec une clé simulée, pas encore avec une vraie : vos rapports anonymes nous le diront.
 en: Wi-Fi — Realtek RTL8821CU and RTL8811CU USB adapters (often with Bluetooth) now have a driver. Tried with a simulated adapter, not yet with a real one: your anonymous reports will tell us.
