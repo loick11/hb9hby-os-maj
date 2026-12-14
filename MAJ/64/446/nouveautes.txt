@@ -13,6 +13,14 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[446] 2026-12-14
+nouveau: Réseau par câble : 6 familles de cartes de plus (3Com 3C905, Broadcom BCM4401, Marvell Yukon, Atheros L1, L1E, L2).
+en: Wired network: 6 more card families (3Com 3C905, Broadcom BCM4401, Marvell Yukon, Atheros L1, L1E, L2).
+nouveau: Wi-Fi Intel des portables de 2007 à 2012 : reconnu. Il lui faut un fichier du fabricant, à prendre sur le site (page Matériel).
+en: Intel Wi-Fi in laptops from 2007 to 2012: recognised. It needs a file from its maker, available on the website (Hardware page).
+correctif: Deux programmes lancés en même temps ne se gênent plus ; les programmes 64 bits se parlent sans erreur.
+en: Two programs started at the same time no longer disturb each other; 64-bit programs talk to each other without errors.
+
 [445] 2026-12-14
 nouveau: Swisslog : ses fenêtres ont une barre de titre. On les déplace, agrandit, réduit et ferme à la souris.
 en: Swisslog: its windows have a title bar. Move, enlarge, minimise and close them with the mouse.
