@@ -13,6 +13,12 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[445] 2026-12-14
+nouveau: Swisslog : ses fenêtres ont une barre de titre. On les déplace, agrandit, réduit et ferme à la souris.
+en: Swisslog: its windows have a title bar. Move, enlarge, minimise and close them with the mouse.
+correctif: Swisslog : la liste des modes s'ouvre et change le mode de la radio ; les fenêtres qui se chevauchent restent nettes.
+en: Swisslog: the mode list opens and changes the mode of the radio; overlapping windows stay clean.
+
 [444] 2026-12-14
 correctif: Aperçus avant impression : Swisslog montre sa page et imprime la liste de vos contacts, avec ses titres et ses cases cochées.
 en: Print previews: Swisslog displays its page and prints your contact list, with its headings and ticked boxes.
