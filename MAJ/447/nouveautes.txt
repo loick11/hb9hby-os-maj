@@ -13,6 +13,14 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[447] 2026-12-15
+nouveau: Wi-Fi Realtek et Ralink des portables de 2007 à 2014 : reconnu, sans rien à télécharger.
+en: Realtek and Ralink Wi-Fi in laptops from 2007 to 2014: recognised, with nothing to download.
+nouveau: Wi-Fi Intel 3945 des portables de 2006 à 2008 : reconnu. Il lui faut un fichier du fabricant, à prendre sur le site (page Matériel).
+en: Intel 3945 Wi-Fi in laptops from 2006 to 2008: recognised. It needs a file from its maker, available on the website (Hardware page).
+correctif: OpsLog : des fonctions que ses pages demandaient sont ajoutées, grâce aux rapports anonymes.
+en: OpsLog: functions its pages asked for have been added, thanks to the anonymous reports.
+
 [446] 2026-12-14
 nouveau: Réseau par câble : 6 familles de cartes de plus (3Com 3C905, Broadcom BCM4401, Marvell Yukon, Atheros L1, L1E, L2).
 en: Wired network: 6 more card families (3Com 3C905, Broadcom BCM4401, Marvell Yukon, Atheros L1, L1E, L2).
