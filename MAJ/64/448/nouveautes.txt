@@ -13,6 +13,12 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[448] 2026-12-15
+correctif: OpsLog : la molette de la souris fait défiler ses listes, et Ctrl + molette change la taille de ses pages (100 à 175 %).
+en: OpsLog: the mouse wheel scrolls its lists, and Ctrl + wheel changes the size of its pages (100 to 175 %).
+correctif: VarAC : une fonction qui lui manquait est ajoutée. Swisslog, RufzXP, OmniRig : moins de faux fichiers manquants dans les rapports.
+en: VarAC: a function it was missing has been added. Swisslog, RufzXP, OmniRig: fewer false missing files in the reports.
+
 [447] 2026-12-15
 nouveau: Wi-Fi Realtek et Ralink des portables de 2007 à 2014 : reconnu, sans rien à télécharger.
 en: Realtek and Ralink Wi-Fi in laptops from 2007 to 2014: recognised, with nothing to download.
