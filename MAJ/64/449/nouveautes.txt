@@ -13,6 +13,10 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[449] 2026-12-15
+correctif: Texte plus lisible : les lettres restent lissées dans tous les programmes (OpsLog notamment), au lieu de perdre leurs traits fins.
+en: More readable text: letters stay smooth in every program (OpsLog in particular), instead of losing their thin strokes.
+
 [448] 2026-12-15
 correctif: OpsLog : la molette de la souris fait défiler ses listes, et Ctrl + molette change la taille de ses pages (100 à 175 %).
 en: OpsLog: the mouse wheel scrolls its lists, and Ctrl + wheel changes the size of its pages (100 to 175 %).
