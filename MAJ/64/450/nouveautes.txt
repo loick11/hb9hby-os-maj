@@ -13,6 +13,14 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[450] 2026-12-16
+correctif: Une seule barre de titre pour les programmes qui dessinent la leur (OpsLog notamment) : le système n'en ajoute plus une deuxième au-dessus.
+en: A single title bar for programs that draw their own (OpsLog in particular): the system no longer adds a second one above it.
+correctif: Image plus calme quand la souris passe sur un programme ou qu'un menu s'ouvre (N1MM Logger+ notamment) : l'écran attend qu'un programme ait fini de dessiner avant de s'afficher.
+en: Calmer picture when the mouse moves over a program or a menu opens (N1MM Logger+ in particular): the screen waits for a program to finish drawing before showing it.
+correctif: Fonctions ajoutées ou complétées pour N1MM Logger+ et le moteur de pages d'OpsLog ; les programmes .NET ne signalent plus à tort un fichier de traduction manquant.
+en: Functions added or completed for N1MM Logger+ and the page engine of OpsLog; .NET programs no longer wrongly report a missing translation file.
+
 [449] 2026-12-15
 correctif: Texte plus lisible : les lettres restent lissées dans tous les programmes (OpsLog notamment), au lieu de perdre leurs traits fins.
 en: More readable text: letters stay smooth in every program (OpsLog in particular), instead of losing their thin strokes.
