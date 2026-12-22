@@ -13,6 +13,11 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[452] 2026-12-22
+correctif: Cartes réseau Killer et Atheros : quand une de ces cartes, que le système sait faire marcher, ne sert pas, la liste du matériel ne dit plus « pas de pilote pour ce modèle » ; elle dit qu'une autre carte réseau sert déjà, ou pourquoi la carte n'a pas démarré.
+en: Killer and Atheros network cards: when one of these cards, which the system can run, is not in use, the hardware list no longer says "no driver for this model"; it says that another network card is already in use, or why the card did not start.
+correctif: Wi-Fi Qualcomm Atheros QCA6174 : si la carte se présente comme un prototype au démarrage, le système la remet à zéro et relit son identité avant de la refuser.
+en: Qualcomm Atheros QCA6174 Wi-Fi: if the card presents itself as a prototype at startup, the system resets it and reads its identity again before refusing it.
 [451] 2026-12-20
 nouveau: Lettres nettes en petit — les polices livrées avec le système disent elles-mêmes comment placer chaque lettre exactement sur les points de l'écran, et le système suit ces indications : le petit texte des menus, des listes et des journaux est plus net.
 en: Sharp small letters — the fonts shipped with the system say themselves how to place each letter exactly on the dots of the screen, and the system now follows them: small text in menus, lists and logs is sharper.
