@@ -1,0 +1,429 @@
+HB9HBY OS
+Copyright (c) 2026 HB9HBY. Tous droits reserves. All rights reserved.
+
+FRANCAIS
+Ce logiciel vous est fourni uniquement pour l'utiliser tel quel. Il est INTERDIT de :
+  - le desassembler, le decompiler ou en faire de la retro-ingenierie ;
+  - le copier, le redistribuer, le vendre, le louer ou le preter ;
+  - en extraire tout ou partie, ou s'en inspirer pour un autre logiciel.
+Le code source n'est pas public et reste la propriete de l'auteur. Aucune garantie :
+le logiciel est fourni « tel quel », l'auteur n'est pas responsable d'un eventuel dommage.
+
+ENGLISH
+This software is provided to you only to run as-is. You MAY NOT:
+  - disassemble, decompile or reverse engineer it;
+  - copy, redistribute, sell, rent or lend it;
+  - extract any part of it, or derive another work from it.
+The source code is private and remains the property of the author. No warranty:
+the software is provided "as is", the author is not liable for any damage.
+
+Contact : loick@hb9hby.ch
+
+====================================================================================================
+COMPOSANTS LIBRES / THIRD-PARTY NOTICES
+
+Certains pilotes et certaines listes de HB9HBY OS s'appuient sur des travaux publies sous des licences libres (BSD, ISC).
+Leurs avis sont reproduits ici, comme ces licences le demandent. Les micrologiciels et les polices ont leurs propres
+avis, a cote d'eux. Ces avis ne changent rien a la licence de HB9HBY OS lui-meme.
+Some drivers and lists of HB9HBY OS build on works released under free licences (BSD, ISC). Their notices follow.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 2008 Stanislav Sedov <stas@FreeBSD.org>. All rights reserved.   [ae.c, ae_reg.h]
+Copyright (c) 2012 Ben Gray <bgray@freebsd.org>. All rights reserved.   [smsc.c]
+Copyright (c) 2020 Ryo Shimizu <ryo@nerv.org> All rights reserved.   [aq.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the
+following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN
+NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 2008, Pyun YongHyeon <yongari@FreeBSD.org> All rights reserved.   [age.c, age_reg.h, ale.c, ale_reg.h, jme.c]
+Copyright (c) 2009, Pyun YongHyeon <yongari@FreeBSD.org> All rights reserved.   [alc.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice unmodified, this list of conditions,
+and the following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE AUTHOR OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY
+WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 2003 Nathan L. Binkert <binkertn@umich.edu>   [msk.c, sk.c]
+Copyright (c) 2005 Jonathan Gray <jsg@openbsd.org>   [nfe.c]
+Copyright (c) 2005, 2006 Jonathan Gray <jsg@openbsd.org>   [nfe.c]
+Copyright (c) 2005, 2006, 2007 Jonathan Gray <jsg@openbsd.org>   [mos.c]
+Copyright (c) 2006, 2007 Damien Bergamini <damien.bergamini@free.fr>   [nfe.c]
+Copyright (c) 2006-2008 Damien Bergamini <damien.bergamini@free.fr>   [wpi.c, wpi_reg.h]
+Copyright (c) 2007 Damien Bergamini <damien.bergamini@free.fr>   [mtwreg.h, rt2860reg.h]
+Copyright (c) 2007, 2008 Damien Bergamini <damien.bergamini@free.fr>   [iwn_reg.h]
+Copyright (c) 2007-2010 Damien Bergamini <damien.bergamini@free.fr>   [iwm.c, iwn.c, iwx.c, ral.c]
+Copyright (c) 2008 Johann Christian Rode <jcrode@gmx.net>   [mos.c]
+Copyright (c) 2008-2009 Atheros Communications Inc.   [athnreg.h]
+Copyright (c) 2008-2010 Damien Bergamini <damien.bergamini@free.fr>   [wifimtw.c, wifirun.c]
+Copyright (c) 2009 Damien Bergamini <damien.bergamini@free.fr>   [athn.c, athn.h, athnreg.h]
+Copyright (c) 2010 Damien Bergamini <damien.bergamini@free.fr>   [rtwn.c, urtwn.c, urtwn_reg.h, wacrtl.c]
+Copyright (c) 2011 Damien Bergamini <damien.bergamini@free.fr>   [athnusb.c]
+Copyright (c) 2013 Tsubai Masanari   [vmxnet3.c]
+Copyright (c) 2013-2014 Kevin Lo   [wifimtw.c, wifirun.c]
+Copyright (c) 2014 Fixup Software Ltd.   [iwm.c, iwx.c]
+Copyright (c) 2014 Kevin Lo <kevlo@FreeBSD.org>   [urtwn.c, wacrtl.c]
+Copyright (c) 2014, 2016 genua gmbh <info@genua.de> Author: Stefan Sperling <stsp@openbsd.org>   [iwm.c, iwx.c]
+Copyright (c) 2015 Stefan Sperling <stsp@openbsd.org>   [rtwn.c, urtwn.c, urtwn_reg.h]
+Copyright (c) 2015-2016 Andriy Voskoboinyk <avos@FreeBSD.org>   [rtwn.c, wacrtl.c]
+Copyright (c) 2016 Nathanial Sloss <nathanialsloss@yahoo.com.au>   [urtwn.c]
+Copyright (c) 2017 Stefan Sperling <stsp@openbsd.org>   [iwm.c]
+Copyright (c) 2017, 2019, 2020 Stefan Sperling <stsp@openbsd.org>   [iwx.c]
+Copyright (c) 2018 Kevin Lo <kevlo@openbsd.org>   [mue.c]
+Copyright (c) 2018 Stefan Sperling <stsp@openbsd.org>   [athnusb.c]
+Copyright (c) 2019, 2020, 2023-2026 Kevin Lo <kevlo@openbsd.org>   [rge.c]
+Copyright (c) 2021 James Hastings   [mtwreg.h, wifimtw.c]
+Copyright (c) 2021 Jonathan Matthew <jonathan@d14n.org>   [aq.c]
+Copyright (c) 2021 Mike Larkin <mlarkin@openbsd.org>   [aq.c]
+Copyright 2023 Stefan Sperling <stsp@openbsd.org>   [qwx.c, qwx_core.c, qwx_pci.c, qwz_core.c, qwz_pci.c]
+
+Permission to use, copy, modify, and distribute this software for any purpose with or without fee is hereby
+granted, provided that the above copyright notice and this permission notice appear in all copies.
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO
+THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING
+OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (C) 2014-2017 aQuantia Corporation. All rights reserved   [aq.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met: (1) Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer. (2) Redistributions in binary form must reproduce the
+above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other
+materials provided with the distribution. (3) The name of the author may not be used to endorse or promote
+products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN
+NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (C) 2016 Felix Fietkau <nbd@nbd.name>   [mwx_reg.h]
+Copyright (C) 2021 MediaTek Inc.   [mwx_reg.h]
+Copyright (c) 2005-2011 Atheros Communications Inc.   [ath10k.c]
+Copyright (c) 2007-2010 Damien Bergamini <damien.bergamini@free.fr>   [mwx.c]
+Copyright (c) 2008-2009 Atheros Communications Inc.   [ar5008reg.h, ar5416reg.h, ar9280reg.h, ar9285reg.h, ar9287reg.h, athn.c, athnhw.c]
+Copyright (c) 2008-2010 Atheros Communications Inc.   [athnhw.c]
+Copyright (c) 2008-2011 Atheros Communications Inc.   [athn9003.c]
+Copyright (c) 2009 Damien Bergamini <damien.bergamini@free.fr>   [ar5008reg.h, ar5416reg.h, ar9280reg.h, ar9285reg.h, ar9287reg.h, athn.c, athnhw.c]
+Copyright (c) 2009-2010 Damien Bergamini <damien.bergamini@free.fr>   [athnhw.c]
+Copyright (c) 2010 Atheros Communications Inc.   [ar9003reg.h, ar9380reg.h, athn9003.c]
+Copyright (c) 2010 Damien Bergamini <damien.bergamini@free.fr>   [ar9003reg.h, ar9380reg.h, athn9003.c]
+Copyright (c) 2010-2011 Atheros Communications Inc.   [ar9003ini.h, athn9003.c]
+Copyright (c) 2010-2011 Atheros Communications, Inc.   [athn9003.c]
+Copyright (c) 2010-2016 Broadcom Corporation   [bwfm.c]
+Copyright (c) 2011-2012 Qualcomm Atheros Inc.   [ar9003ini.h]
+Copyright (c) 2011-2014,2016-2017 Qualcomm Atheros, Inc.   [ath10k.c]
+Copyright (c) 2011-2015,2017 Qualcomm Atheros, Inc.   [ath10k.c]
+Copyright (c) 2011-2016 Qualcomm Atheros, Inc.   [ath10k.c]
+Copyright (c) 2011-2017 Qualcomm Atheros, Inc.   [ath10k.c]
+Copyright (c) 2014 Broadcom Corporation   [bwfm.c]
+Copyright (c) 2014-2017 Qualcomm Atheros, Inc.   [ath10k.c]
+Copyright (c) 2015 Qualcomm Atheros Inc.   [athn9003.c]
+Copyright (c) 2015-2016 Qualcomm Atheros, Inc.   [ath10k.c]
+Copyright (c) 2016 Felix Fietkau <nbd@nbd.name>   [mwx.c]
+Copyright (c) 2016,2017 Patrick Wildt <patrick@blueri.se>   [bwfm.c]
+Copyright (c) 2017 Patrick Wildt <patrick@blueri.se>   [bwfm.c]
+Copyright (c) 2017 Stefan Sperling <stsp@openbsd.org>   [mwx.c]
+Copyright (c) 2018 The Linux Foundation. All rights reserved.   [ath10k.c]
+Copyright (c) 2018, The Linux Foundation. All rights reserved.   [ath10k.c]
+Copyright (c) 2018-2019, The Linux Foundation. All rights reserved.   [ath10k.c]
+Copyright (c) 2021 Lorenzo Bianconi <lorenzo.bianconi83@gmail.com>   [mwx.c]
+Copyright (c) 2021 MediaTek Inc.   [mwx.c]
+Copyright (c) 2021, 2023-2024 Qualcomm Innovation Center, Inc. All rights reserved.   [ath10k.c]
+Copyright (c) 2021-2024 Qualcomm Innovation Center, Inc. All rights reserved.   [ath10k.c]
+Copyright (c) 2022 Claudio Jeker <claudio@openbsd.org>   [mwx.c, mwx_reg.h]
+Copyright (c) 2022 Qualcomm Innovation Center, Inc. All rights reserved.   [ath10k.c]
+Copyright (c) 2022, 2024 Qualcomm Innovation Center, Inc. All rights reserved.   [ath10k.c]
+Copyright (c) 2022-2024 Qualcomm Innovation Center, Inc. All rights reserved.   [ath10k.c]
+Copyright (c) 2024 Qualcomm Innovation Center, Inc. All rights reserved.   [ath10k.c]
+
+Permission to use, copy, modify, and/or distribute this software for any purpose with or without fee is hereby
+granted, provided that the above copyright notice and this permission notice appear in all copies.
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH REGARD TO
+THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS. IN NO EVENT SHALL THE AUTHOR BE
+LIABLE FOR ANY SPECIAL, DIRECT, INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR OTHER TORTIOUS ACTION, ARISING
+OUT OF OR IN CONNECTION WITH THE USE OR PERFORMANCE OF
+THIS SOFTWARE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 1997, 1998 Bill Paul <wpaul@ctr.columbia.edu>. All rights reserved.   [vr.c, xl_reg.h]
+Copyright (c) 1997, 1998, 1999 Bill Paul <wpaul@ctr.columbia.edu>. All rights reserved.   [sis.c, xl.c]
+Copyright (c) 1997, 1998, 1999 Bill Paul <wpaul@ee.columbia.edu>. All rights reserved.   [sis.c]
+Copyright (c) 1997, 1998, 1999, 2000 Bill Paul <wpaul@ctr.columbia.edu>. All rights reserved.   [msk.c, sk.c]
+Copyright (c) 1997, 1998, 1999, 2000-2003 Bill Paul <wpaul@windriver.com>. All rights reserved.   [axe.c, mos.c]
+Copyright (c) 1997, 1998, 1999, 2001 Bill Paul <wpaul@windriver.com>. All rights reserved.   [bge.c]
+Copyright (c) 2001 Wind River Systems   [bge.c]
+Copyright (c) 2004 Bill Paul <wpaul@windriver.com>. All rights reserved.   [vge.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the
+following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+3. All advertising materials mentioning features or use of this software must display the following
+acknowledgement: This product includes software developed by Bill Paul.
+4. Neither the name of the author nor the names of any co-contributors may be used to endorse or promote
+products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY Bill Paul AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL Bill Paul OR THE VOICES IN HIS HEAD BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 2013-2014 Kevin Lo All rights reserved.   [axge.c]
+Copyright (c) 2014 Jakub Wojciech Klama <jceel@FreeBSD.org>   [fnmarques_tables.h]
+Copyright (c) 2015, 2016, 2019 Kevin Lo <kevlo@openbsd.org>   [ure.c]
+Copyright (c) 2015-2016 Andriy Voskoboinyk <avos@FreeBSD.org> --- rtl8812a/ et rtl8821a/ (tous les fichiers repris) ---   [wacrtl.c]
+Copyright (c) 2015-2016 Vladimir Kondratyev <wulf@FreeBSD.org> All rights reserved.   [fnmarques_tables.h]
+Copyright (c) 2016 Andriy Voskoboinyk <avos@FreeBSD.org> All rights reserved.   [wacrtl.c, wacrtl_tab.h]
+Copyright (c) 2020 Jonathon Fletcher <jonathon.fletcher@gmail.com> All rights reserved.   [ure.c]
+Copyright (c) 2021 Alexander Motin <mav@FreeBSD.org>   [pci.c]
+Copyright 2019 Cisco Systems, Inc. All rights reserved.   [pci.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the
+following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE AUTHOR OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY
+WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 2003 Clifford Wright. All rights reserved.   [bce.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the
+following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+3. The name of the author may not be used to endorse or promote products derived from this software without
+specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT
+LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN
+NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR
+PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT
+LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright 2010 The ChromiumOS Authors   [fnmarques_tables.h]
+Copyright 2015 The ChromiumOS Authors Use of this source code is governed by a BSD-style license that can be found in the LICENSE file.   [fnmarques_tables.h]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met: * Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer. * Redistributions in binary form must reproduce the
+above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other
+materials provided with the distribution. * Neither the name of Google LLC nor the names of its contributors
+may be used to endorse or promote products derived from this software without specific prior written
+permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (C) 2005-2014, 2018-2026 Intel Corporation   [iwx.c]
+Copyright (C) 2013-2015 Intel Mobile Communications GmbH   [iwx.c]
+Copyright (C) 2015-2017 Intel Deutschland GmbH   [iwx.c]
+Copyright (C) 2016 Felix Fietkau <nbd@nbd.name>   [wacax.c]
+Copyright (C) 2018 Lorenzo Bianconi <lorenzo.bianconi83@gmail.com> --- mcu.c ---   [wacax.c]
+Copyright (C) 2019 Lorenzo Bianconi <lorenzo.bianconi83@gmail.com> --- mt76.h, tx.c, mac80211.c ---   [wacax.c]
+Copyright (C) 2020 MediaTek Inc. --- mt76_connac2_mac.h ---   [wacax.c]
+Copyright (C) 2020 MediaTek Inc. --- mt792x_core.c, mt792x_mac.c, mt792x.h, mt792x_regs.h ---   [wacax.c]
+Copyright (C) 2022 MediaTek Inc. --- usb.c ---   [wacax.c]
+Copyright (C) 2022 MediaTek Inc. Author: Lorenzo Bianconi <lorenzo@kernel.org> --- mt792x_usb.c ---   [wacax.c]
+Copyright (C) 2023 MediaTek Inc. --- mt76_connac_mcu.c, mt76_connac_mcu.h, mt76_connac_mac.c, mt76_connac.h ---   [wacax.c]
+Copyright (C) 2023 MediaTek Inc. Author: Lorenzo Bianconi <lorenzo@kernel.org> --- mt7921/mcu.c, mt7921/mac.c, mt7921/init.c, mt7921/main.c, mt7921/mcu.h, mt7921/mt7921.h, mt7921/regs.h ---   [wacax.c]
+Copyright 2024 Fiona Klute (rtw8723x.c, rtw8723x.h)   [rtw88_puces.h]
+Copyright(c) 2018-2019 Realtek Corporation   [rtw88.c, rtw88_coeur.h, rtw88_puces.h, rtw88_reg.h, rtw88_tables.h, rtw88_usb.h]
+Copyright(c) 2019-2026 Realtek Corporation   [rtw89.c]
+Copyright(c) 2019-2026 Realtek Corporation (chaque fichier repris garde plus bas son propre avis)   [rtw89_8851b.c, rtw89_8852a.c, rtw89_8852b.c, rtw89_8852c.c, rtw89_coeur.h, rtw89_reg.h]
+pci.ids : Copyright (c) Martin Mares <mj@ucw.cz>, Albert Pool, and other volunteers from the PCI ID Project.   [gpu_noms.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the
+following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or
+promote products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright(c) 2005 - 2013 Intel Corporation. All rights reserved.   [iwm.c]
+Copyright(c) 2005 - 2014 Intel Corporation. All rights reserved.   [iwm_reg.h]
+Copyright(c) 2005 - 2014 Intel Corporation. All rights reserved. All rights reserved.   [iwm_reg.h]
+Copyright(c) 2007 - 2013 Intel Corporation. All rights reserved.   [iwm.c]
+Copyright(c) 2013 - 2015 Intel Mobile Communications GmbH   [iwm.c]
+Copyright(c) 2016 Intel Deutschland GmbH   [iwm.c]
+Copyright(c) 2016 Intel Deutschland GmbH All rights reserved.   [iwm.c]
+Copyright(c) 2017 Intel Deutschland GmbH   [iwx.c, iwx_reg.h]
+Copyright(c) 2018 - 2019 Intel Corporation   [iwx_reg.h]
+Copyright(c) 2018 - 2019 Intel Corporation All rights reserved.   [iwx.c, iwx_reg.h]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met: * Redistributions of source code must retain the above copyright notice,
+this list of conditions and the following disclaimer. * Redistributions in binary form must reproduce the
+above copyright notice, this list of conditions and the following disclaimer in the documentation and/or other
+materials provided with the distribution. * Neither the name Intel Corporation nor the names of its
+contributors may be used to endorse or promote products derived from this software without specific prior
+written permission.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT OWNER OR CONTRIBUTORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (C) 2020 MediaTek Inc.   [mwx.c]
+Copyright (C) 2023 MediaTek Inc.   [mwx.c]
+Copyright (c) 2018-2019 The Linux Foundation.   [qwx.c, qwx_core.c, qwz_core.c]
+Copyright (c) 2018-2019 The Linux Foundation. All rights reserved.   [qwx_var.h, qwz_var.h]
+Copyright (c) 2018-2021 The Linux Foundation. All rights reserved.   [qwx.c, qwx_pci.c, qwx_reg.h, qwz_pci.c, qwz_reg.h]
+Copyright (c) 2021-2022 Qualcomm Innovation Center, Inc. All rights reserved.   [qwx.c, qwx_core.c, qwz_core.c]
+Copyright (c) 2021-2022, Qualcomm Innovation Center, Inc.   [qwx.c, qwx_pci.c, qwx_reg.h, qwz_pci.c, qwz_reg.h]
+Copyright (c) [xxxx]-[xxxx] [Owner Organization] All rights reserved.   [mwx.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted (subject to the
+limitations in the disclaimer below) provided that the following conditions are met: * Redistributions of
+source code must retain the above copyright notice, this list of conditions and the following disclaimer. *
+Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution. * Neither the
+name of [Owner Organization] nor the names of its contributors may be used to endorse or promote products
+derived from this software without specific prior written permission. NO EXPRESS OR IMPLIED LICENSES TO ANY
+PARTY'S PATENT RIGHTS ARE GRANTED BY THIS LICENSE.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 1997, 1998, 1999 Bill Paul <wpaul@ctr.columbia.edu>. All rights reserved.   [se.c]
+Copyright (c) 2007, 2008 Alexander Pohoyda <alexander.pohoyda@gmx.net>   [se.c]
+Copyright (c) 2008, 2009, 2010 Nikolay Denev <ndenev@gmail.com>   [se.c]
+Copyright (c) 2009, 2010 Christopher Zimmermann <madroach@zakweb.de>   [se.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the
+following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+3. All advertising materials mentioning features or use of this software must display the following
+acknowledgement: This product includes software developed by Bill Paul.
+4. Neither the name of the author nor the names of any co-contributors may be used to endorse or promote
+products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY Bill Paul AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL AUTHORS OR THE VOICES IN THEIR HEADS BE LIABLE FOR ANY DIRECT, INDIRECT,
+INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF
+SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON
+ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE)
+ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (c) 2003 Shingo WATANABE <nabe@nabechan.org>. All rights reserved.   [udav.c]
+Copyright (c) 2014 Takayoshi SASANO <uaa@uaa.org.uk> (RD9700 support)   [udav.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted provided that
+the following conditions are met:
+1. Redistributions of source code must retain the above copyright notice, this list of conditions and the
+following disclaimer.
+2. Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution.
+3. Neither the name of the author nor the names of any co-contributors may be used to endorse or promote
+products derived from this software without specific prior written permission.
+THIS SOFTWARE IS PROVIDED BY THE AUTHOR AND CONTRIBUTORS ``AS IS'' AND ANY EXPRESS OR IMPLIED WARRANTIES,
+INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE
+ARE DISCLAIMED. IN NO EVENT SHALL THE AUTHOR OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS
+OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF
+LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY
+WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+----------------------------------------------------------------------------------------------------
+Copyright (C) 2016 Felix Fietkau <nbd@nbd.name>   [wacmt.c]
+Copyright (C) 2018 Lorenzo Bianconi <lorenzo.bianconi83@gmail.com>   [wacmt.c]
+Copyright (C) 2018 Stanislaw Gruszka <stf_xl@wp.pl>   [wacmt.c]
+
+Redistribution and use in source and binary forms, with or without modification, are permitted (subject to the
+limitations in the disclaimer below) provided that the following conditions are met: * Redistributions of
+source code must retain the above copyright notice, this list of conditions and the following disclaimer. *
+Redistributions in binary form must reproduce the above copyright notice, this list of conditions and the
+following disclaimer in the documentation and/or other materials provided with the distribution. * Neither the
+name of the copyright holder nor the names of its contributors may be used to endorse or promote products
+derived from this software without specific prior written permission. NO EXPRESS OR IMPLIED LICENSES TO ANY
+PARTY'S PATENT RIGHTS ARE GRANTED BY THIS LICENSE.
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED
+WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO,
+PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR
+OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF
+THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
