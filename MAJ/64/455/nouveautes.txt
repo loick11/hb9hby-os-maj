@@ -13,6 +13,33 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[455] 2026-12-26
+nouveau: Logiciels en mode texte — chacun a maintenant sa vraie fenêtre, avec son écran, ses couleurs, sa saisie et son défilement.
+en: Text-mode programs — each one now has its own real window, with its screen, colours, input and scrolling.
+nouveau: Fichiers de commandes (.bat, .cmd) — les commandes qu'ils appellent sont là : find, findstr, sort, more, choice, timeout, attrib, fc, xcopy, robocopy, tree, where, ping, ipconfig, date, time, vol, assoc, ftype... avec les mêmes réponses et les mêmes codes de retour que prévu.
+en: Command files (.bat, .cmd) — the commands they call are there: find, findstr, sort, more, choice, timeout, attrib, fc, xcopy, robocopy, tree, where, ping, ipconfig, date, time, vol, assoc, ftype... with the expected answers and return codes.
+nouveau: Pupitres et claviers MIDI par USB — les logiciels qui savent s'en servir les voient (boutons et potentiomètres pour piloter la radio). Pas encore essayé avec un vrai pupitre.
+en: USB MIDI controllers and keyboards — programs that can use them now see them (buttons and knobs to drive the radio). Not tried with a real controller yet.
+nouveau: Glisser et déposer — un fichier ou un texte peut être glissé dans un logiciel qui l'accepte, ou d'un logiciel à l'autre.
+en: Drag and drop — a file or a text can be dragged into a program that accepts it, or from one program to another.
+nouveau: Heure par récepteur GPS — un logiciel peut mettre le système à l'heure, utile en portable loin de tout réseau. Pas encore essayé avec un vrai récepteur.
+en: Time from a GPS receiver — a program can set the system clock, useful when operating portable far from any network. Not tried with a real receiver yet.
+nouveau: Batterie du portable — les logiciels connaissent la charge réelle de la batterie.
+en: Laptop battery — programs now know the real battery charge.
+correctif: Langue des logiciels — un logiciel écrit en plusieurs langues choisit la vôtre, et non plus la première venue.
+en: Program language — a program written in several languages picks yours, not just the first one.
+correctif: Écriture et dessin — textes penchés ou verticaux, soulignés, colonnes des listes, images de tous les formats, même très grandes (cartes du monde), palettes de couleurs et arcs sont placés comme leurs auteurs l'ont prévu.
+en: Text and drawing — slanted or vertical text, underlining, list columns, images of every format, even very large ones (world maps), colour palettes and arcs are placed as their authors intended.
+correctif: Réglages, dates et nombres — les fichiers de réglages (.ini), les dates et les nombres sont lus et écrits exactement comme les logiciels s'y attendent.
+en: Settings, dates and numbers — settings files (.ini), dates and numbers are read and written exactly as programs expect.
+correctif: Listes, tableaux, arbres, onglets, champs et réglettes — au clavier comme à la souris, ils réagissent maintenant comme les logiciels s'y attendent (plus de 75 000 réponses comparées une à une).
+en: Lists, tables, trees, tabs, fields and sliders — with the keyboard or the mouse, they now react the way programs expect (over 75,000 answers compared one by one).
+correctif: Sons par morceaux — les logiciels qui lisent ou enregistrent un fichier de son petit à petit (enregistreurs de QSO, messages vocaux) fonctionnent ; le mélangeur du système répond à leurs réglages.
+en: Sound in pieces — programs that read or record a sound file bit by bit (QSO recorders, voice messages) work; the system mixer answers their settings.
+correctif: Mémoire des logiciels — la fenêtre « Imprimer » et la lecture d'un titre de fenêtre pouvaient abîmer la mémoire d'un logiciel, qui plantait plus tard sans raison visible. C'est réparé.
+en: Program memory — the "Print" window and reading a window title could damage the memory of a program, which then crashed later for no visible reason. This is fixed.
+correctif: Titres, champs et messages — leurs textes arrivent entiers, accents compris, dans les anciens logiciels comme dans les récents. Certains logiciels 64 bits s'arrêtaient dès l'ouverture de leur fenêtre : ils continuent maintenant.
+en: Titles, fields and messages — their texts arrive complete, accents included, in old and recent programs alike. Some 64-bit programs used to stop as soon as their window opened: they now carry on.
 [454] 2026-12-26
 correctif: Écran bleu — depuis la 453, certains logiciels, surtout parmi les plus anciens, pouvaient arrêter tout le système dès leur lancement. La cause est trouvée et corrigée ; un essai vérifie maintenant ce cas à chaque révision.
 en: Blue screen — since 453, some programs, mostly older ones, could stop the whole system as soon as they were launched. The cause has been found and fixed; a test now checks this case at every revision.
