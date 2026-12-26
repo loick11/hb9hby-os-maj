@@ -13,6 +13,19 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[454] 2026-12-26
+correctif: Écran bleu — depuis la 453, certains logiciels, surtout parmi les plus anciens, pouvaient arrêter tout le système dès leur lancement. La cause est trouvée et corrigée ; un essai vérifie maintenant ce cas à chaque révision.
+en: Blue screen — since 453, some programs, mostly older ones, could stop the whole system as soon as they were launched. The cause has been found and fixed; a test now checks this case at every revision.
+nouveau: Aide des logiciels — le menu « Aide » des logiciels et les fichiers d'aide (.chm) s'ouvrent, avec le sommaire, l'index, la recherche dans toutes les pages, l'impression et l'agrandissement (CW Skimmer, CwGet, RufzXP, CS-705, RS-BA1, TQSL...).
+en: Program help — the "Help" menu of programs and help files (.chm) now open, with contents, index, search in every page, printing and zoom (CW Skimmer, CwGet, RufzXP, CS-705, RS-BA1, TQSL...).
+nouveau: Étiqueteuses et imprimantes à tickets — un logiciel qui parle lui-même à son imprimante (Zebra, Dymo...) peut maintenant lui envoyer son travail directement, par USB ou par le réseau. Pas encore essayé sur une vraie imprimante.
+en: Label and receipt printers — a program that speaks to its printer itself (Zebra, Dymo...) can now send its job straight to it, by USB or over the network. Not tried on a real printer yet.
+nouveau: Impression des logiciels .NET — aperçu avant impression, formats de papier, marges et taille des textes comme leurs auteurs l'ont prévu ; les dessins enregistrés (EMF, WMF) des étiquettes et des rapports sont complets.
+en: Printing from .NET programs — print preview, paper sizes, margins and text size as their authors intended; the recorded drawings (EMF, WMF) of labels and reports are complete.
+nouveau: Textes arabes, hébreux et d'autres écritures — les logiciels peuvent demander au système leur mise en forme : sens de lecture, coupure des lignes, place des lettres.
+en: Arabic, Hebrew and other scripts — programs can ask the system to lay them out: reading direction, line breaks, position of the letters.
+correctif: Lancement des logiciels — les options données à un logiciel (chemins avec espaces, guillemets, longues listes) et les variables du système lui arrivent exactement comme prévu, en 32 et en 64 bits.
+en: Launching programs — the options given to a program (paths with spaces, quotes, long lists) and the system variables reach it exactly as intended, in 32-bit and 64-bit programs.
 [453] 2026-12-25
 nouveau: Affichage, sur tous les PC — l'image part maintenant vers la carte graphique par paquets au lieu de point par point, quelle que soit la marque de la carte. Si l'image était abîmée, l'option de démarrage « combine=non » remet l'ancienne façon.
 en: Display, on every PC — the picture now goes to the graphics card in bursts instead of dot by dot, whatever the make of the card. Should the picture be damaged, the boot option "combine=non" restores the old way.
