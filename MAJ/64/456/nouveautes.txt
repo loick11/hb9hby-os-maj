@@ -13,6 +13,16 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[456] 2026-12-26
+correctif: Sécurité — un logiciel 64 bits mal fait ou malveillant pouvait écrire dans la mémoire du système, ou arrêter le PC. Il est maintenant refusé, et le reste continue.
+en: Security — a faulty or malicious 64-bit program could write into the system's memory, or stop the PC. It is now refused, and everything else keeps running.
+nouveau: Renseignements du PC — les logiciels 64 bits peuvent maintenant demander le modèle du PC, son processeur, sa mémoire et ses disques, comme les logiciels 32 bits.
+en: PC information — 64-bit programs can now ask for the PC model, its processor, memory and disks, just like 32-bit programs.
+correctif: Installation — la question des rapports et la fenêtre des nouveautés attendent maintenant la fin de l'installation.
+en: Installation — the reports question and the "what's new" window now wait until the installation is finished.
+correctif: Port COM1 — le mode de dépannage reconnaît aussi les ports série lents. Pas encore essayé avec un vrai port.
+en: COM1 port — troubleshooting mode now also recognises slow serial ports. Not tried with a real port yet.
+
 [455] 2026-12-26
 nouveau: Logiciels en mode texte — chacun a maintenant sa vraie fenêtre, avec son écran, ses couleurs, sa saisie et son défilement.
 en: Text-mode programs — each one now has its own real window, with its screen, colours, input and scrolling.
