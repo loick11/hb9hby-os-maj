@@ -13,6 +13,18 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[457] 2026-12-27
+nouveau: Gpredict 2.7 — le logiciel de poursuite des satellites s'ouvre et fonctionne : carte, vue polaire, prochains passages, préférences et stations.
+en: Gpredict 2.7 — the satellite tracking program now opens and works: map, polar view, upcoming passes, preferences and ground stations.
+correctif: Menus — les menus transparents de certains logiciels modernes étaient illisibles. Ils s'affichent correctement.
+en: Menus — transparent menus in some modern programs were unreadable. They now display correctly.
+correctif: Clavier — les signes @, # et € (touche AltGr) ne s'écrivaient pas dans certains logiciels modernes, comme Gpredict. Ils s'écrivent maintenant.
+en: Keyboard — the @, # and € signs (AltGr key) could not be typed in some modern programs, such as Gpredict. They now work.
+correctif: Firefox — les boutons réduire, agrandir et fermer étaient des carrés vides. Ils ont maintenant leur dessin.
+en: Firefox — the minimize, maximize and close buttons were empty squares. They now show their icons.
+correctif: TQSL — l'aide affichait le code de la page au lieu du texte. Elle s'affiche normalement.
+en: TQSL — the help window showed the page's code instead of the text. It now displays normally.
+
 [456] 2026-12-26
 correctif: Sécurité — un logiciel 64 bits mal fait ou malveillant pouvait écrire dans la mémoire du système, ou arrêter le PC. Il est maintenant refusé, et le reste continue.
 en: Security — a faulty or malicious 64-bit program could write into the system's memory, or stop the PC. It is now refused, and everything else keeps running.
