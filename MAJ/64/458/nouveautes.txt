@@ -13,6 +13,14 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[458] 2026-12-27
+nouveau: WSJT-X et JS8Call — les boutons, cases, listes, onglets et barres de progression ont un aspect moderne et net, au lieu de l'ancien relief gris.
+en: WSJT-X and JS8Call — buttons, check boxes, lists, tabs and progress bars now have a clean, modern look instead of the old grey relief.
+nouveau: Autres logiciels — RufzXP, VarAC et tous les logiciels qui demandent l'aspect moderne au système le reçoivent aussi.
+en: Other programs — RufzXP, VarAC and every program that asks the system for the modern look now get it too.
+correctif: Raccourcis clavier — WSJT-X et JS8Call ne voyaient pas les touches Ctrl, Alt et Maj : leurs raccourcis restaient sans effet. Ils répondent maintenant.
+en: Keyboard shortcuts — WSJT-X and JS8Call did not see the Ctrl, Alt and Shift keys, so their shortcuts did nothing. They now work.
+
 [457] 2026-12-27
 nouveau: Gpredict 2.7 — le logiciel de poursuite des satellites s'ouvre et fonctionne : carte, vue polaire, prochains passages, préférences et stations.
 en: Gpredict 2.7 — the satellite tracking program now opens and works: map, polar view, upcoming passes, preferences and ground stations.
