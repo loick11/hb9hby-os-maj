@@ -13,6 +13,20 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[460] 2026-12-28
+correctif: Swisslog — il s'ouvrait dans une toute petite fenêtre, même sur un grand écran. Il prend maintenant une bonne partie de l'écran, comme tous les logiciels qui laissent le système choisir leur taille.
+en: Swisslog — it opened in a very small frame, even on a large screen. It now takes up a good part of the screen, like every program that lets the system choose its size.
+correctif: Dates — Swisslog et d'autres logiciels anciens écrivaient des dates à l'américaine, le mois d'abord. Ils suivent maintenant le réglage du système : jour, mois, année.
+en: Dates — Swisslog and other older programs wrote some dates the American way, month first. They now follow the system setting: day, month, year.
+correctif: 4nec2 — son menu passait sur deux lignes et cachait le bas de la fenêtre. Il tient maintenant sur une seule ligne, et tout se voit.
+en: 4nec2 — its menu wrapped onto two lines and hid the bottom of the program. It now fits on one line, and everything is visible.
+correctif: Mémoire — la version 64 bits du système annonçait « 0 Mo » de mémoire utilisée. Elle donne maintenant le vrai chiffre.
+en: Memory — the 64-bit version of the system reported “0 MB” of memory in use. It now gives the real figure.
+correctif: Internet — un logiciel qui ouvre beaucoup de connexions à la suite pouvait, très rarement, s'en voir refuser une sans raison. C'est réglé.
+en: Internet — a program that opens many connections in a row could, very rarely, have one refused for no reason. This is fixed.
+correctif: Internet (64 bits) — un logiciel qui avait reçu un cookie d'un site pouvait planter quand on le relançait. C'est réglé.
+en: Internet (64-bit) — a program that had received a cookie from a website could crash when you started it again. This is fixed.
+
 [459] 2026-12-28
 correctif: OpsLog — il pouvait s'arrêter au moment de s'ouvrir. Il s'ouvre maintenant normalement.
 en: OpsLog — it could stop while opening. It now opens normally.
