@@ -13,6 +13,32 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[462] 2026-12-28
+correctif: 4nec2 — sa vue en 3D ne s'ouvrait pas. Elle s'ouvre maintenant et dessine l'antenne. Les autres logiciels anciens qui dessinent en 3D en profitent aussi.
+en: 4nec2 — its 3D view did not open. It now opens and draws the antenna. Other older programs that draw in 3D benefit too.
+correctif: Bureau — la touche du système avec D montre maintenant vraiment le bureau : les questions et les petites boîtes passent aussi derrière. Une seconde fois, tout revient à sa place.
+en: Desktop — the system key with D now really shows the desktop: questions and small boxes go behind it too. Press it again and everything comes back to its place.
+correctif: Fenêtres — un logiciel réglé pour rester « toujours devant » y reste, même quand on clique ailleurs.
+en: Display — a program set to stay “always on top” now stays there, even when you click somewhere else.
+correctif: Fenêtres — quand un logiciel pose une question, sa fenêtre revient avec elle. La question ne se cache plus derrière un autre logiciel.
+en: Display — when a program asks a question, the program comes forward with it. The question no longer hides behind another program.
+correctif: Listes — dans les logiciels, les listes et les tableaux montrent maintenant autant de lignes que prévu, sans ligne coupée en bas.
+en: Lists — in your programs, lists and tables now show as many lines as intended, with no line cut off at the bottom.
+correctif: Petites images — celles des listes et des arborescences des logiciels s'affichent toutes, comme les livres et les pages dans l'aide de TQSL. Les cases et les marques dessinées par un logiciel aussi.
+en: Small pictures — those in the lists and trees of your programs now all appear, like the books and pages in the TQSL help. So do the boxes and marks drawn by a program.
+correctif: Listes à choix — après avoir tapé un texte, la flèche du bas écrit bien le choix suivant.
+en: Drop-down lists — after typing some text, the down arrow now writes the next choice correctly.
+correctif: Boutons et cadres — dans les logiciels au style classique, les reliefs, les cases à cocher, les ronds et les flèches ont maintenant leur vrai dessin. Une forme remplie avec une couleur du système n'est plus blanche.
+en: Buttons and frames — in classic-style programs, raised edges, check boxes, round buttons and arrows now have their true look. A shape filled with a system colour is no longer white.
+correctif: Swisslog — deux boutons de sa barre perdaient leur image une fois le logiciel ouvert ; ils la gardent. Dans tous les logiciels, un bouton n'est plus redessiné deux fois pour rien.
+en: Swisslog — two buttons of its toolbar lost their picture once the program was open; they now keep it. In every program, a button is no longer drawn twice for nothing.
+correctif: DXLog — sa barre d'outils était grise à l'ouverture ; elle a tout de suite sa vraie couleur. Dans les logiciels modernes, un dessin limité à une forme ronde ou arrondie garde cette forme ; il remplissait tout un rectangle.
+en: DXLog — its toolbar was grey when the program opened; it now has its true colour at once. In modern programs, a drawing limited to a round or rounded shape keeps that shape; it used to fill a whole rectangle.
+correctif: Dates — un logiciel qui demande la date seule, ou l'heure seule, la reçoit bien sans l'autre.
+en: Dates — a program that asks for the date alone, or the time alone, now gets it without the other.
+correctif: Texte — dans les zones de texte mis en forme, Ctrl + Y refait ce que l'on vient d'annuler.
+en: Text — in formatted text areas, Ctrl + Y now redoes what you have just undone.
+
 [461] 2026-12-28
 correctif: OpsLog — à partir de la deuxième ouverture, il pouvait s'arrêter avec « The WebView2 process crashed ». Il s'ouvre maintenant à chaque fois.
 en: OpsLog — from the second time you opened it, it could stop with “The WebView2 process crashed”. It now opens every time.
