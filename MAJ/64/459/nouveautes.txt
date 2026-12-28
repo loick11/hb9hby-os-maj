@@ -13,6 +13,14 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[459] 2026-12-28
+correctif: OpsLog — il pouvait s'arrêter au moment de s'ouvrir. Il s'ouvre maintenant normalement.
+en: OpsLog — it could stop while opening. It now opens normally.
+correctif: VarAC — sur les écrans plus grands que 1280 x 720, des boutons et des zones manquaient ou se chevauchaient. Tout est maintenant à sa place.
+en: VarAC — on screens larger than 1280 x 720, buttons and areas were missing or overlapped. Everything is now in its place.
+nouveau: Images — les programmes récents peuvent lire leurs images (PNG, JPEG, BMP, GIF, icônes) par la bibliothèque moderne du système.
+en: Pictures — recent programs can now read their pictures (PNG, JPEG, BMP, GIF, icons) through the system's modern library.
+
 [458] 2026-12-27
 nouveau: WSJT-X et JS8Call — les boutons, cases, listes, onglets et barres de progression ont un aspect moderne et net, au lieu de l'ancien relief gris.
 en: WSJT-X and JS8Call — buttons, check boxes, lists, tabs and progress bars now have a clean, modern look instead of the old grey relief.
