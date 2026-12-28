@@ -13,6 +13,16 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[461] 2026-12-28
+correctif: OpsLog — à partir de la deuxième ouverture, il pouvait s'arrêter avec « The WebView2 process crashed ». Il s'ouvre maintenant à chaque fois.
+en: OpsLog — from the second time you opened it, it could stop with “The WebView2 process crashed”. It now opens every time.
+correctif: VarAC — quand on le relançait, un message d'erreur de connexion pouvait apparaître, ou il se fermait. C'est réglé.
+en: VarAC — when you started it again, a connection error message could appear, or it closed. This is fixed.
+correctif: Logiciels — un logiciel qui plantait pouvait rester ouvert sans fenêtre, et ne plus se rouvrir. Il se ferme maintenant complètement.
+en: Programs — a program that crashed could stay open without a window, and not open again. It now closes completely.
+correctif: Internet — un logiciel qui se connecte à un autre pas encore prêt lui laisse maintenant deux secondes, au lieu d'échouer tout de suite.
+en: Internet — a program that connects to another one that is not ready yet now gives it two seconds, instead of failing at once.
+
 [460] 2026-12-28
 correctif: Swisslog — il s'ouvrait dans une toute petite fenêtre, même sur un grand écran. Il prend maintenant une bonne partie de l'écran, comme tous les logiciels qui laissent le système choisir leur taille.
 en: Swisslog — it opened in a very small frame, even on a large screen. It now takes up a good part of the screen, like every program that lets the system choose its size.
