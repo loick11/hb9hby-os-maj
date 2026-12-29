@@ -13,6 +13,32 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[466] 2026-12-29
+correctif: Listes en icônes et en colonnes — dans les logiciels, chaque nom est maintenant à sa vraie place, sous son image ou à côté. Un nom long passe sur deux lignes.
+en: Lists shown as icons or in columns — in your programs, every name is now in its right place, under its picture or beside it. A long name goes onto two lines.
+nouveau: Listes — quand une liste est plus large que sa fenêtre, une barre en bas se tire à la souris pour voir la suite.
+en: Lists — when a list is wider than its window, a bar at the bottom can be dragged with the mouse to see the rest.
+correctif: Listes — les flèches du clavier vont à l'article voisin, et les touches de page avancent d'une page juste.
+en: Lists — the arrow keys go to the nearest item, and the page keys move by exactly one page.
+
+[465] 2026-12-29
+correctif: Champs — le texte est à sa vraie place dans les champs des logiciels : à gauche, au centre ou à droite, comme le logiciel le demande.
+en: Text fields — the text is in its right place in the fields of your programs: left, centre or right, as the program asks.
+correctif: DXLog — dans la sauvegarde automatique, la petite case des minutes paraissait vide. Son nombre se voit de nouveau.
+en: DXLog — in the automatic backup window, the small minutes box looked empty. Its number can be seen again.
+correctif: Fenêtres — les deux coins arrondis du bas n'ont plus de taches noires.
+en: Display — the two rounded bottom corners no longer show black marks.
+
+[464] 2026-12-29
+nouveau: Annonces — quand un logiciel a quelque chose à dire, une petite carte apparaît en bas à droite, une à la fois. Avant, on ne voyait rien.
+en: Notices — when a program has something to say, a small card appears at the bottom right, one at a time. Before, nothing was shown.
+nouveau: Barre du bas — le bouton d'un logiciel qui vous attend clignote, puis reste orange jusqu'à ce que vous l'ouvriez.
+en: Taskbar — the button of a program that is waiting for you blinks, then stays orange until you open it.
+nouveau: Barre du bas — un logiciel peut montrer sur son bouton où il en est d'un long travail.
+en: Taskbar — a program can show on its button how far a long job has got.
+correctif: Petits ordinateurs — avec très peu de mémoire, agrandir une fenêtre n'est plus refusé.
+en: Small computers — with very little memory, enlarging a window is no longer refused.
+
 [463] 2026-12-29
 correctif: Logiciels de 64 bits — ceux qui dessinent avec le dessin moderne du système (images, courbes, cartes, textes lissés) le font maintenant entièrement. Avant, un tel logiciel pouvait s'arrêter ou laisser une image vide.
 en: 64-bit programs — those that use the system's modern drawing (pictures, curves, maps, smooth text) can now use all of it. Before, such a program could stop or leave an empty picture.
