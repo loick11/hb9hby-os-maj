@@ -13,6 +13,30 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[467] 2026-12-29
+correctif: Fichiers — quand un fichier en remplace un autre, l'ancien n'est plus jamais perdu si le remplacement échoue.
+en: Files — when a file replaces another one, the old one is never lost any more if the replacement fails.
+nouveau: Explorateur de fichiers — il montre tous les fichiers d'un dossier. On peut en choisir plusieurs, et une grande copie montre où elle en est.
+en: File explorer — it shows all the files of a folder. You can select several, and a large copy shows how far it has got.
+nouveau: Bloc-notes — on peut rechercher, remplacer, annuler et aller à une ligne. Chaque fichier garde son codage quand on l'enregistre.
+en: Notepad — you can find, replace, undo and go to a line. Each file keeps its encoding when you save it.
+correctif: Corbeille — elle reçoit des milliers de fichiers d'un coup. Avant, elle s'arrêtait au 25e.
+en: Recycle bin — it takes thousands of files at once. Before, it stopped at the 25th.
+correctif: Carnet de trafic — tous les contacts se voient, avec leur date, et la fenêtre peut s'agrandir.
+en: Logbook — all the contacts can be seen, with their date, and the window can be enlarged.
+correctif: Noms de fichiers — les noms écrits en russe, en grec ou en polonais sont acceptés dans vos logiciels et dans les nôtres.
+en: File names — names written in Russian, Greek or Polish are accepted in your programs and in ours.
+correctif: Calculette — elle montre jusqu'à 15 chiffres, et une division par zéro est signalée.
+en: Calculator — it shows up to 15 digits, and a division by zero is reported.
+correctif: Longues lignes — dans les logiciels, une barre en bas permet de lire la fin des lignes trop longues.
+en: Long lines — in your programs, a bar at the bottom lets you read the end of lines that are too long.
+nouveau: Installation — les disques des portables réglés en mode « RAID » d'Intel sont maintenant vus.
+en: Installation — disks in laptops set to Intel "RAID" mode are now seen.
+correctif: Installation — si la clé USB n'a pas été écrite comme il faut, l'installation l'explique et dit comment la refaire.
+en: Installation — if the USB stick was not written the right way, the installer explains it and says how to make it again.
+correctif: Réseau par câble — les cartes Realtek sont réveillées au démarrage si l'ancien système les avait mises en veille.
+en: Wired network — Realtek cards are woken at startup if the previous system had put them to sleep.
+
 [466] 2026-12-29
 correctif: Listes en icônes et en colonnes — dans les logiciels, chaque nom est maintenant à sa vraie place, sous son image ou à côté. Un nom long passe sur deux lignes.
 en: Lists shown as icons or in columns — in your programs, every name is now in its right place, under its picture or beside it. A long name goes onto two lines.
