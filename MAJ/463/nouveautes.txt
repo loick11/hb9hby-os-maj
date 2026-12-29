@@ -13,6 +13,24 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[463] 2026-12-29
+correctif: Logiciels de 64 bits — ceux qui dessinent avec le dessin moderne du système (images, courbes, cartes, textes lissés) le font maintenant entièrement. Avant, un tel logiciel pouvait s'arrêter ou laisser une image vide.
+en: 64-bit programs — those that use the system's modern drawing (pictures, curves, maps, smooth text) can now use all of it. Before, such a program could stop or leave an empty picture.
+correctif: Fenêtres — quand un champ, une liste ou un bouton change, il n'efface plus l'étiquette posée par-dessus. Dans VarAC, « Currently sending » restait à moitié cachée dès que le modem répondait.
+en: Display — when a field, a list or a button changes, it no longer wipes the label placed over it. In VarAC, “Currently sending” stayed half hidden as soon as the modem answered.
+correctif: Listes à choix — une liste où l'on peut écrire prend maintenant les couleurs choisies par son logiciel, dans le champ et dans la liste ouverte. Elle restait blanche.
+en: Drop-down lists — a list you can type in now takes the colours chosen by its program, in the field and in the open list. It stayed white.
+correctif: Images — une image agrandie, réduite ou tournée par un logiciel a maintenant les bons bords et les bonnes couleurs, au point près.
+en: Pictures — a picture enlarged, reduced or rotated by a program now has the right edges and the right colours, pixel for pixel.
+nouveau: Images animées — un logiciel peut montrer toutes les images d'un GIF animé ; il n'en recevait que la première.
+en: Animated pictures — a program can show every frame of an animated GIF; it only received the first one.
+nouveau: Effets — flou, netteté, lumière, contraste, teinte et couleurs : un logiciel peut les demander au système pour ses images.
+en: Effects — blur, sharpness, brightness, contrast, hue and colours: a program can ask the system for them on its pictures.
+correctif: Textes — un logiciel qui mesure plusieurs mots d'une phrase en une seule fois ne risque plus de s'arrêter.
+en: Text — a program that measures several words of a sentence in one go no longer risks stopping.
+correctif: Fichiers d'images — une image abîmée, ou un fichier qui n'en est pas une, est refusé proprement : le logiciel reçoit la bonne réponse.
+en: Picture files — a damaged picture, or a file that is not a picture, is refused properly: the program gets the right answer.
+
 [462] 2026-12-28
 correctif: 4nec2 — sa vue en 3D ne s'ouvrait pas. Elle s'ouvre maintenant et dessine l'antenne. Les autres logiciels anciens qui dessinent en 3D en profitent aussi.
 en: 4nec2 — its 3D view did not open. It now opens and draws the antenna. Other older programs that draw in 3D benefit too.
