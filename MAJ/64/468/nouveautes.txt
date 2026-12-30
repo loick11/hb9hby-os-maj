@@ -13,6 +13,32 @@
 # Tant qu'un bloc porte « À COMPLÉTER » après son numéro, tools/officielle.sh refuse de fabriquer cette révision.
 # Les lignes qui commencent par # ne sont pas lues.
 
+[468] 2026-12-30
+correctif: Ouverture des logiciels — un logiciel pouvait se fermer tout seul au moment de s'ouvrir, au hasard, avec le noyau 64 bits. La cause est trouvée et corrigée.
+en: Opening programs — with the 64-bit kernel, a program could close by itself at random while opening. The cause has been found and fixed.
+correctif: Clé USB — des fichiers pouvaient être abîmés ou perdus quand plusieurs logiciels écrivaient en même temps sur une clé ou un disque USB. Chacun écrit maintenant à son tour.
+en: USB stick — files could be damaged or lost when several programs wrote to a USB stick or USB disk at the same time. Each one now writes in turn.
+correctif: Clavier et souris — plus de lettres perdues ni de souris saccadée pendant que l'ordinateur écrit sur une clé USB ou un disque lent.
+en: Keyboard and mouse — no more lost letters or jerky mouse while the computer writes to a USB stick or a slow disk.
+correctif: Son USB — le son d'une carte ou d'une radio USB n'est plus ralenti pendant que l'ordinateur écrit sur un disque.
+en: USB sound — the sound of a USB sound card or radio no longer slows down while the computer writes to a disk.
+correctif: Noyau 32 bits — un logiciel qui se sert sans arrêt du disque ne bloque plus les autres logiciels.
+en: 32-bit kernel — a program that uses the disk all the time no longer blocks the other programs.
+correctif: Raccourcis clavier — un logiciel très occupé pouvait manquer un raccourci comme Ctrl+C. L'état des touches suit maintenant ce que le logiciel lit.
+en: Keyboard shortcuts — a very busy program could miss a shortcut such as Ctrl+C. The state of the keys now follows what the program reads.
+nouveau: Invite de commandes — la touche Tab complète les noms de fichiers et de dossiers.
+en: Command prompt — the Tab key completes file and folder names.
+correctif: Invite de commandes — Ctrl+C arrête la commande en cours et laisse la fenêtre ouverte. Avant, la fenêtre se fermait.
+en: Command prompt — Ctrl+C stops the running command and leaves the window open. Before, the window closed.
+nouveau: Invite de commandes — « dir » a toutes ses options, et « help » ou « /? » explique chaque commande.
+en: Command prompt — "dir" has all its options, and "help" or "/?" explains each command.
+correctif: Invite de commandes — les accents, le grec et le russe s'affichent bien, et les fichiers de commandes (.bat) sont mieux suivis.
+en: Command prompt — accents, Greek and Russian are shown correctly, and command files (.bat) are followed more closely.
+correctif: Copie — la commande « copy » copie tous les fichiers. Avant, elle s'arrêtait au 512e sans le dire.
+en: Copy — the "copy" command copies all the files. Before, it stopped at the 512th without saying so.
+correctif: Lecteur de cartes à puce — une carte retirée en plein échange ne bloque plus le logiciel pendant 20 secondes, et une carte changée juste après est bien reconnue.
+en: Smart card reader — a card removed in the middle of an exchange no longer blocks the program for 20 seconds, and a card swapped right after is recognised.
+
 [467] 2026-12-29
 correctif: Fichiers — quand un fichier en remplace un autre, l'ancien n'est plus jamais perdu si le remplacement échoue.
 en: Files — when a file replaces another one, the old one is never lost any more if the replacement fails.
